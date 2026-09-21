@@ -1,0 +1,160 @@
+<main id="main-content" class="contatti-container">
+  
+  <!-- Section Title Header -->
+  <header class="contatti-header">
+    <h1 i18n="@@contattiTitle">Contatti & Prenotazioni</h1>
+    <p class="contatti-subtitle" i18n="@@contattiSubtitle">
+      Hai domande o vuoi prenotare un primo colloquio conoscitivo? Compila il modulo sottostante o utilizza i canali diretti dello studio nell'oliveto.
+    </p>
+  </header>
+
+  <div class="contatti-wrapper">
+    
+    <!-- Left Column: Direct Practical Info -->
+    <section class="info-sidebar" aria-labelledby="sidebar-heading">
+      <h2 id="sidebar-heading" i18n="@@contattiSidebarHeading">Lo Studio</h2>
+      
+      <div class="info-card">
+        <div class="info-item">
+          <span class="info-icon" aria-hidden="true">📍</span>
+          <div>
+            <h3 i18n="@@contattiLocTitle">Sede Presenziale</h3>
+            <p i18n="@@contattiLocDesc">Immerso nella quiete dell'oliveto — [Città/Provincia], Italia</p>
+          </div>
+        </div>
+
+        <div class="info-item">
+          <span class="info-icon" aria-hidden="true">💻</span>
+          <div>
+            <h3 i18n="@@contattiOnlineTitle">Consulenza Online</h3>
+            <p i18n="@@contattiOnlineDesc">Disponibile tramite piattaforme video protette ovunque ti trovi nel mondo.</p>
+          </div>
+        </div>
+
+        <div class="info-item">
+          <span class="info-icon" aria-hidden="true">✉️</span>
+          <div>
+            <h3>Email</h3>
+            <p><a href="mailto:info@loliveto.it">info&#64;loliveto.it</a></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="compliance-note">
+        <p i18n="@@contattiComplianceText">
+          * Ai sensi della legge italiana, tutte le prestazioni sanitarie seguono le linee guida del Codice Deontologico degli Psicologi Italiani.
+        </p>
+      </div>
+    </section>
+
+    <!-- Right Column: Accessible Form Context -->
+    <section class="form-section" aria-labelledby="form-heading">
+      <h2 id="form-heading" class="sr-only" i18n="@@contattiFormHeading">Invia un messaggio</h2>
+
+      <!-- Accessible Live Announcement for form success state -->
+      <div aria-live="polite">
+        @if (formSubmitted()) {
+          <div class="success-banner" role="alert">
+            <span class="success-icon" aria-hidden="true">🎉</span>
+            <div>
+              <h3 i18n="@@contattiSuccessTitle">Grazie per avermi contattata!</h3>
+              <p i18n="@@contattiSuccessDesc">Il tuo messaggio è stato inviato correttamente. Ti risponderò al più presto, solitamente entro 24-48 ore lavorative.</p>
+            </div>
+          </div>
+        }
+      </div>
+
+      <form #contactForm="ngForm" (ngSubmit)="onSubmit(contactForm)" novalidate class="booking-form">
+        
+        <!-- Name Field -->
+        <div class="form-group">
+          <label for="name" i18n="@@contattiLabelName">Nome e Cognome *</label>
+          <input 
+            type="text" 
+            id="name" 
+            name="name" 
+            required 
+            #nameModel="ngModel"
+            [(ngModel)]="formData.name"
+            [class.input-error]="nameModel.invalid && nameModel.touched"
+            placeholder="Es. Maria Rossi">
+        </div>
+
+        <!-- Email Field -->
+        <div class="form-group">
+          <label for="email" i18n="@@contattiLabelEmail">Indirizzo Email *</label>
+          <input 
+            type="email" 
+            id="email" 
+            name="email" 
+            required 
+            email
+            #emailModel="ngModel"
+            [(ngModel)]="formData.email"
+            [class.input-error]="emailModel.invalid && emailModel.touched"
+            placeholder="maria.rossi@example.com">
+        </div>
+
+        <!-- Pathway Choice Dropdown -->
+        <div class="form-group">
+          <label for="spaceInterest" i18n="@@contattiLabelSpace">Percorso di interesse</label>
+          <select id="spaceInterest" name="spaceInterest" [(ngModel)]="formData.spaceInterest">
+            <option value="chioma" i18n="@@contattiOptChioma">Spazio Chioma (Terapia Quotidiana)</option>
+            <option value="confini" i18n="@@contattiOptConfini">Spazio Oltre i Confini (Supporto Transculturale)</option>
+            <option value="raccolta" i18n="@@contattiOptRaccolta">Spazio Raccolta (Gruppi e Laboratori)</option>
+          </select>
+        </div>
+
+        <!-- Language Selection Input -->
+        <div class="form-group">
+          <label for="langPreference" i18n="@@contattiLabelLang">Lingua preferita per le sedute</label>
+          <select id="langPreference" name="langPreference" [(ngModel)]="formData.langPreference">
+            <option value="it">Italiano</option>
+            <option value="es">Español</option>
+            <option value="en">English</option>
+            <option value="fr">Français</option>
+          </select>
+        </div>
+
+        <!-- Message Field -->
+        <div class="form-group">
+          <label for="message" i18n="@@contattiLabelMsg">Come posso aiutarti? *</label>
+          <textarea 
+            id="message" 
+            name="message" 
+            rows="5" 
+            required
+            #msgModel="ngModel"
+            [(ngModel)]="formData.message"
+            [class.input-error]="msgModel.invalid && msgModel.touched"
+            placeholder="Scrivi qui una breve descrizione della tua richiesta..."></textarea>
+        </div>
+
+        <!-- Accessible Privacy Policy Checkbox compliance -->
+        <div class="form-group checkbox-group">
+          <input 
+            type="checkbox" 
+            id="privacyAccepted" 
+            name="privacyAccepted" 
+            required
+            #privacyModel="ngModel"
+            [(ngModel)]="formData.privacyAccepted">
+          <label for="privacyAccepted" i18n="@@contattiLabelPrivacy">
+            Accetto il trattamento dei dati personali secondo la <a routerLink="/privacy-policy" target="_blank">Privacy Policy</a> dello studio. *
+          </label>
+        </div>
+
+        <!-- Submit Button -->
+        <button 
+          type="submit" 
+          class="submit-btn" 
+          [disabled]="contactForm.invalid"
+          i18n="@@contattiSubmitBtn">
+          Invia Messaggio
+        </button>
+
+      </form>
+    </section>
+
+  </div>
+</main>

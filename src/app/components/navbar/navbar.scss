@@ -1,0 +1,166 @@
+// Layout Variable Scopes (Synced to design philosophy)
+$verde-salvia: #87a987;
+$violeta-lavanda: #e3d7ff;
+$ciruela-profundo: #3b1c32;
+$verde-bosque: #1e3f20;
+
+.navbar {
+  background-color: #ffffff;
+  border-bottom: 2px solid rgba($verde-salvia, 0.2);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+
+  .navbar-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .navbar-brand {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    text-decoration: none;
+    color: $verde-bosque;
+    font-weight: 700;
+    font-size: 1.4rem;
+
+    &:focus-visible {
+      outline: 3px solid $ciruela-profundo;
+      outline-offset: 4px;
+    }
+  }
+
+  .navbar-menu {
+    display: flex;
+    align-items: center;
+    gap: 2.5rem;
+  }
+
+  .nav-links {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+    margin: 0;
+    padding: 0;
+
+    a {
+      text-decoration: none;
+      color: $ciruela-profundo;
+      font-weight: 500;
+      padding: 0.5rem 0;
+      border-bottom: 2px solid transparent;
+      transition: all 0.2s ease;
+
+      &:hover, &.active {
+        color: $verde-bosque;
+        border-bottom: 2px solid $verde-salvia;
+      }
+
+      &:focus-visible {
+        outline: 2px solid $ciruela-profundo;
+        outline-offset: 4px;
+      }
+    }
+  }
+}
+
+// Accessible Multi-Language Selector Dropdown
+.lang-selector {
+  position: relative;
+
+  .lang-dropdown-btn {
+    background: #fcfcfc;
+    border: 1px solid rgba($ciruela-profundo, 0.2);
+    color: $ciruela-profundo;
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+
+    &:hover {
+      background-color: rgba($violeta-lavanda, 0.4);
+    }
+
+    &:focus-visible {
+      outline: 2px solid $ciruela-profundo;
+    }
+  }
+
+  .lang-dropdown-menu {
+    position: absolute;
+    right: 0;
+    top: 110%;
+    background-color: white;
+    border: 1px solid rgba($ciruela-profundo, 0.1);
+    box-shadow: 0 8px 24px rgba($ciruela-profundo, 0.15);
+    border-radius: 8px;
+    list-style: none;
+    padding: 0.5rem 0;
+    min-width: 140px;
+
+    a {
+      display: block;
+      padding: 0.6rem 1.2rem;
+      text-decoration: none;
+      color: $ciruela-profundo;
+      font-size: 0.95rem;
+
+      &:hover, &:focus-visible {
+        background-color: rgba($verde-salvia, 0.15);
+        color: $verde-bosque;
+        outline: none;
+      }
+
+      &.active-lang {
+        font-weight: 700;
+        background-color: rgba($violeta-lavanda, 0.3);
+      }
+    }
+  }
+}
+
+// Responsive Mobile Adjustments
+@media (max-width: 768px) {
+  .mobile-toggle {
+    display: block;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0.5rem;
+
+    &:focus-visible {
+      outline: 2px solid $ciruela-profundo;
+    }
+  }
+
+  .navbar-menu {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: #ffffff;
+    padding: 2rem;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+
+    &.active {
+      display: flex;
+    }
+  }
+
+  .nav-links {
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+  }
+}

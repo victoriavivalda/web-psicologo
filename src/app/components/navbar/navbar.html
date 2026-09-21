@@ -1,0 +1,65 @@
+<nav class="navbar" role="navigation" aria-label="Main Navigation">
+  <div class="navbar-container">
+    
+    <!-- Branding Link / Logo -->
+    <a routerLink="/" class="navbar-brand" (click)="closeMenus()" aria-label="L'Oliveto Home">
+      <span class="brand-logo" aria-hidden="true">🌿</span>
+      <span class="brand-name">L'Oliveto</span>
+    </a>
+
+    <!-- Accessible Mobile Toggle Button -->
+    <button 
+      class="mobile-toggle" 
+      [attr.aria-expanded]="isMobileMenuOpen()" 
+      aria-controls="navbar-menu" 
+      aria-label="Toggle mobile navigation menu"
+      (click)="toggleMobileMenu()">
+      <span class="burger-bar" [class.open]="isMobileMenuOpen()"></span>
+    </button>
+
+    <!-- Navigation Menu Links -->
+    <div id="navbar-menu" class="navbar-menu" [class.active]="isMobileMenuOpen()">
+      <ul class="nav-links">
+        <li>
+          <a routerLink="/" [routerLinkActiveOptions]="{exact: true}" routerLinkActive="active" (click)="closeMenus()" i18n="@@navHome">Home</a>
+        </li>
+        <li>
+          <a routerLink="/spazi" routerLinkActive="active" (click)="closeMenus()" i18n="@@navSpazi">I Miei Spazi</a>
+        </li>
+        <li>
+          <a routerLink="/contatti" routerLinkActive="active" (click)="closeMenus()" i18n="@@navContatti">Contatti</a>
+        </li>
+      </ul>
+
+      <!-- Accessible Language Selector Dropdown -->
+      <div class="lang-selector">
+        <button 
+          class="lang-dropdown-btn"
+          [attr.aria-expanded]="isLangDropdownOpen()"
+          aria-haspopup="true"
+          aria-label="Change language. Current language is Italian"
+          (click)="toggleLangDropdown()">
+          🌐 {{ currentLanguageLabel }}
+          <span class="arrow-indicator" aria-hidden="true">▼</span>
+        </button>
+
+        @if (isLangDropdownOpen()) {
+          <ul class="lang-dropdown-menu" role="menu">
+            @for (lang of languages; track lang.code) {
+              <li role="none">
+                <a 
+                  href="/{{ lang.code }}/" 
+                  role="menuitem"
+                  [class.active-lang]="currentLocale === lang.code"
+                  (click)="closeMenus()">
+                  {{ lang.label }}
+                </a>
+              </li>
+            }
+          </ul>
+        }
+      </div>
+
+    </div>
+  </div>
+</nav>

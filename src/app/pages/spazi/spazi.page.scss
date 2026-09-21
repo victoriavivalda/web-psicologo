@@ -1,0 +1,204 @@
+// Theme Variable Scopes
+$verde-salvia: #87a987;
+$violeta-lavanda: #e3d7ff;
+$ciruela-profundo: #3b1c32;
+$verde-bosque: #1e3f20;
+
+.spazi-container {
+  padding: 4rem max(2rem, calc((100vw - 1200px) / 2));
+}
+
+// 1. Header Layout
+.spazi-header {
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto 5rem auto;
+
+  h1 {
+    font-size: clamp(2rem, 3.5vw, 2.8rem);
+    color: $ciruela-profundo;
+    margin-bottom: 1.5rem;
+  }
+
+  .spazi-subtitle {
+    font-size: 1.15rem;
+    line-height: 1.6;
+    color: rgba($ciruela-profundo, 0.85);
+  }
+}
+
+// 2. Spaces Grid / Articles Layout
+.spaces-showcase {
+  display: flex;
+  flex-direction: column;
+  gap: 5rem;
+}
+
+.space-article {
+  display: grid;
+  grid-template-columns: 1.3fr 0.7fr;
+  gap: 4rem;
+  background-color: #ffffff;
+  border-radius: 16px;
+  border: 1px solid rgba($ciruela-profundo, 0.05);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.02);
+  overflow: hidden;
+  transition: transform 0.3s ease;
+
+  &:hover {
+    transform: translateY(-4px);
+  }
+
+  // Alternates layout view matching beautiful asymmetric flow
+  &:nth-of-type(even) {
+    grid-template-columns: 0.7fr 1.3fr;
+    
+    .space-content {
+      order: 2;
+    }
+    .space-visual {
+      order: 1;
+    }
+  }
+
+  .space-content {
+    padding: 3.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+  }
+
+  .space-badge {
+    align-self: flex-start;
+    background-color: rgba($verde-salvia, 0.15);
+    color: $verde-bosque;
+    padding: 0.4rem 1rem;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+
+    &.badge-purple {
+      background-color: rgba($violeta-lavanda, 0.35);
+      color: $ciruela-profundo;
+    }
+  }
+
+  h2 {
+    font-size: 1.8rem;
+    color: $ciruela-profundo;
+    margin: 0;
+  }
+
+  p {
+    line-height: 1.6;
+    color: rgba($ciruela-profundo, 0.9);
+    font-size: 1.05rem;
+  }
+
+  .space-features-list {
+    margin: 0.5rem 0;
+    padding-left: 1.2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+
+    li {
+      line-height: 1.5;
+      color: $ciruela-profundo;
+      position: relative;
+      list-style-type: square;
+    }
+  }
+
+  .space-meta-info {
+    margin-top: 1rem;
+    font-size: 0.9rem;
+    padding: 0.8rem 1rem;
+    background-color: #fcfcfc;
+    border-radius: 6px;
+    border: 1px dashed rgba($ciruela-profundo, 0.1);
+  }
+
+  // Decorative Visual Column inside card
+  .space-visual {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    .visual-large-icon {
+      font-size: 4.5rem;
+    }
+
+    &.card-tint-green {
+      background-color: rgba($verde-salvia, 0.12);
+    }
+
+    &.card-tint-violet {
+      background-color: rgba($violeta-lavanda, 0.25);
+    }
+  }
+}
+
+// 3. CTA Box Layout
+.spazi-cta {
+  text-align: center;
+  background: linear-gradient(135deg, rgba($verde-salvia, 0.15) 0%, rgba($violeta-lavanda, 0.25) 100%);
+  padding: 4rem 2rem;
+  border-radius: 16px;
+  margin-top: 6rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.2rem;
+
+  h3 {
+    font-size: 1.6rem;
+    color: $verde-bosque;
+    margin: 0;
+  }
+
+  p {
+    max-width: 600px;
+    line-height: 1.6;
+    margin: 0 0 1rem 0;
+  }
+
+  .btn-cta {
+    background-color: $ciruela-profundo;
+    color: white;
+    padding: 0.9rem 2.5rem;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+    box-shadow: 0 4px 15px rgba($ciruela-profundo, 0.2);
+    transition: background-color 0.2s, transform 0.2s;
+
+    &:hover {
+      background-color: $verde-bosque;
+      transform: translateY(-2px);
+    }
+
+    &:focus-visible {
+      outline: 3px solid $verde-bosque;
+      outline-offset: 3px;
+    }
+  }
+}
+
+// Responsive Settings
+@media (max-width: 992px) {
+  .space-article, .space-article:nth-of-type(even) {
+    grid-template-columns: 1fr;
+    
+    .space-content {
+      order: 1;
+      padding: 2.5rem;
+    }
+    .space-visual {
+      order: 2;
+      padding: 3rem 0;
+    }
+  }
+}

@@ -1,0 +1,24 @@
+// Paleta de Colores: Profundidad y Vitalidad
+$verde-olivo: #87a987;     // Fondo suave, frescura, bienestar
+$violeta-lavanda: #e3d7ffd; // Fondo suave, introspección, calma
+$ciruela-profundo: #3b1c32; // Tipografía principal (Alto contraste accesible)
+$verde-bosque: #1e3f20;     // Botones y enlaces principales
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  color: $ciruela-profundo;
+  background-color: #fdfdfd; // Blanco roto orgánico
+}
+
+// Clase global para accesibilidad (Lectores de pantalla)
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+}

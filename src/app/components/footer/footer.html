@@ -1,0 +1,72 @@
+<footer class="site-footer" role="contentinfo" aria-label="Site Footer">
+  <div class="footer-container">
+    
+    <!-- Branding & Professional Registry Info Block -->
+    <div class="footer-brand-section">
+      <div class="footer-logo">
+        <span class="emoji-icon" aria-hidden="true">🌿</span>
+        <span class="logo-text">L'Oliveto</span>
+      </div>
+      <p class="brand-tagline" i18n="@@footerTagline">
+        Uno spazio terapeutico profondo e vitale per coltivare la resilienza nel quotidiano.
+      </p>
+      
+      <!-- Legal Compliance Block (Essential for Italy) -->
+      <div class="legal-credentials">
+        <p class="credential-item">
+          <strong>Dott.ssa [Nome Cognome]</strong>
+        </p>
+        <p class="credential-item" i18n="@@footerAlbo">
+          Psicologa Clinica | Iscritta all'Albo degli Psicologi della Regione [Nome Regione], N° [Numero].
+        </p>
+        <p class="credential-item">
+          P.IVA: IT01234567890
+        </p>
+      </div>
+    </div>
+
+    <!-- Quick Navigation Links Tree -->
+    <div class="footer-links-section">
+      <h2 class="footer-heading" i18n="@@footerNavHeading">Esplora gli spazi</h2>
+      <ul class="footer-nav">
+        <li><a routerLink="/" i18n="@@footerNavHome">Home / Benvenuto</a></li>
+        <li><a routerLink="/chi-sono" i18n="@@footerNavChiSono">Chi Sono & Le Radici</a></li>
+        <li><a routerLink="/spazi" i18n="@@footerNavSpazi">I Miei Spazi Terapeutici</a></li>
+        <li><a routerLink="/contatti" i18n="@@footerNavContatti">Contatti & Prenotazioni</a></li>
+      </ul>
+    </div>
+
+    <!-- Contact & Practical Session Modalities Info -->
+    <div class="footer-contact-section">
+      <h2 class="footer-heading" i18n="@@footerContactHeading">Contatti</h2>
+      <ul class="contact-details">
+        <li>
+          <span class="contact-icon" aria-hidden="true">📍</span>
+          <span i18n="@@footerAddress">Studio nell'Oliveto — [Città/Provincia], Italia</span>
+        </li>
+        <li>
+          <span class="contact-icon" aria-hidden="true">💻</span>
+          <span i18n="@@footerOnline">Disponibile anche per consulenze Online</span>
+        </li>
+        <li>
+          <span class="contact-icon" aria-hidden="true">✉️</span>
+          <a href="mailto:info@loliveto.it">info&#64;loliveto.it</a>
+        </li>
+      </ul>
+    </div>
+
+  </div>
+
+  <!-- Bottom Copyright and Privacy/Cookies Compliance Bar -->
+  <div class="footer-bottom-bar">
+    <div class="bottom-container">
+      <p class="copyright">
+        &copy; {{ currentYear }} L'Oliveto. All rights reserved.
+      </p>
+      <div class="legal-links">
+        <a routerLink="/privacy-policy" i18n="@@footerPrivacy">Privacy Policy</a>
+        <a routerLink="/cookie-policy" i18n="@@footerCookies">Cookie Policy</a>
+      </div>
+    </div>
+  </div>
+</footer>

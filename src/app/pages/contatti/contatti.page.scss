@@ -1,0 +1,224 @@
+// Theme Variable Scopes
+$verde-salvia: #87a987;
+$violeta-lavanda: #e3d7ff;
+$ciruela-profundo: #3b1c32;
+$verde-bosque: #1e3f20;
+
+.contatti-container {
+  padding: 4rem max(2rem, calc((100vw - 1200px) / 2));
+}
+
+.contatti-header {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto 4rem auto;
+
+  h1 {
+    font-size: clamp(2rem, 3.5vw, 2.8rem);
+    color: $ciruela-profundo;
+    margin-bottom: 1rem;
+  }
+
+  .contatti-subtitle {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: rgba($ciruela-profundo, 0.85);
+  }
+}
+
+// Layout Configuration Split Grid
+.contatti-wrapper {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  gap: 5rem;
+  align-items: start;
+}
+
+// 1. Sidebar Details
+.info-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+
+  h2 {
+    color: $verde-bosque;
+    font-size: 1.5rem;
+    margin: 0;
+  }
+
+  .info-card {
+    background-color: #ffffff;
+    border: 1px solid rgba($ciruela-profundo, 0.05);
+    border-radius: 12px;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.8rem;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.01);
+  }
+
+  .info-item {
+    display: flex;
+    gap: 1rem;
+    align-items: flex-start;
+
+    .info-icon {
+      font-size: 1.5rem;
+      background-color: rgba($verde-salvia, 0.15);
+      padding: 0.5rem;
+      border-radius: 50%;
+      line-height: 1;
+    }
+
+    h3 {
+      margin: 0 0 0.3rem 0;
+      font-size: 1.1rem;
+      color: $ciruela-profundo;
+    }
+
+    p {
+      margin: 0;
+      color: rgba($ciruela-profundo, 0.8);
+      font-size: 0.95rem;
+      line-height: 1.4;
+    }
+
+    a {
+      color: $verde-bosque;
+      text-decoration: none;
+      font-weight: 500;
+      &:hover { text-decoration: underline; }
+    }
+  }
+
+  .compliance-note {
+    font-size: 0.85rem;
+    color: rgba($ciruela-profundo, 0.6);
+    line-height: 1.5;
+  }
+}
+
+// 2. Interactive Form Controls Layout
+.booking-form {
+  background-color: #ffffff;
+  border: 1px solid rgba($ciruela-profundo, 0.05);
+  padding: 3.5rem;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.02);
+  display: flex;
+  flex-direction: column;
+  gap: 1.8rem;
+
+  .form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+
+    label {
+      font-weight: 600;
+      font-size: 0.95rem;
+      color: $ciruela-profundo;
+    }
+
+    input[type="text"], input[type="email"], select, textarea {
+      padding: 0.8rem 1rem;
+      border: 1px solid rgba($ciruela-profundo, 0.2);
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 1rem;
+      color: $ciruela-profundo;
+      background-color: #fdfdfd;
+      transition: border-color 0.2s, box-shadow 0.2s;
+
+      &:focus {
+        outline: none;
+        border-color: $verde-bosque;
+        box-shadow: 0 0 0 3px rgba($verde-salvia, 0.3);
+      }
+
+      &.input-error {
+        border-color: #c94c4c;
+        background-color: #fff8f8;
+      }
+    }
+  }
+
+  .checkbox-group {
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 0.8rem;
+    margin: 0.5rem 0;
+
+    input[type="checkbox"] {
+      width: 18px;
+      height: 18px;
+      margin-top: 0.1rem;
+      accent-color: $verde-bosque;
+    }
+
+    label {
+      font-weight: 400;
+      font-size: 0.9rem;
+      line-height: 1.5;
+      color: rgba($ciruela-profundo, 0.85);
+
+      a {
+        color: $verde-bosque;
+        font-weight: 500;
+      }
+    }
+  }
+
+  .submit-btn {
+    background-color: $verde-bosque;
+    color: white;
+    border: none;
+    padding: 1rem;
+    border-radius: 30px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s, opacity 0.2s;
+
+    &:hover:not(:disabled) {
+      background-color: $ciruela-profundo;
+    }
+
+    &:disabled {
+      opacity: 0.5;
+      cursor: not-allowed;
+    }
+
+    &:focus-visible {
+      outline: 3px solid $ciruela-profundo;
+      outline-offset: 2px;
+    }
+  }
+}
+
+// Success Alert Banner Styles
+.success-banner {
+  background-color: rgba($verde-salvia, 0.15);
+  border-left: 4px solid $verde-salvia;
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+
+  .success-icon { font-size: 1.8rem; line-height: 1; }
+  h3 { margin: 0 0 0.3rem 0; color: $verde-bosque; font-size: 1.15rem; }
+  p { margin: 0; font-size: 0.95rem; line-height: 1.5; }
+}
+
+// Media Query Breaks
+@media (max-width: 992px) {
+  .contatti-wrapper {
+    grid-template-columns: 1fr;
+    gap: 3.5rem;
+  }
+  .booking-form {
+    padding: 2rem;
+  }
+}

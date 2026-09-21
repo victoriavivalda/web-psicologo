@@ -1,0 +1,162 @@
+// Layout Theme Variable Hooks
+$verde-salvia: #87a987;
+$violeta-lavanda: #e3d7ff;
+$ciruela-profundo: #3b1c32;
+$verde-bosque: #1e3f20;
+
+.site-footer {
+  background-color: #f7f9f7; // Very soft organic warm white
+  border-top: 1px solid rgba($verde-salvia, 0.25);
+  color: $ciruela-profundo;
+  padding: 4rem 0 0 0;
+  font-size: 0.95rem;
+
+  .footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem 3rem 2rem;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 4rem;
+  }
+
+  // Branding Section Formatting
+  .footer-brand-section {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+
+    .footer-logo {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: $verde-bosque;
+    }
+
+    .brand-tagline {
+      line-height: 1.6;
+      opacity: 0.85;
+      max-width: 400px;
+    }
+
+    .legal-credentials {
+      margin-top: 1rem;
+      padding: 1rem;
+      background-color: rgba($violeta-lavanda, 0.25);
+      border-radius: 8px;
+      border-left: 3px solid $verde-salvia;
+
+      .credential-item {
+        margin: 0 0 0.4rem 0;
+        font-size: 0.85rem;
+        line-height: 1.5;
+        opacity: 0.9;
+
+        &:last-child {
+          margin-bottom: 0;
+        }
+      }
+    }
+  }
+
+  // Headings & Links Layout Structure
+  .footer-heading {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: $verde-bosque;
+    margin: 0 0 1.5rem 0;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+
+  .footer-nav, .contact-details {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+
+    li {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.5rem;
+      line-height: 1.5;
+    }
+
+    a {
+      color: $ciruela-profundo;
+      text-decoration: none;
+      transition: color 0.2s ease;
+
+      &:hover {
+        color: $verde-bosque;
+        text-decoration: underline;
+      }
+
+      &:focus-visible {
+        outline: 2px solid $ciruela-profundo;
+        outline-offset: 4px;
+      }
+    }
+  }
+
+  // Bottom Legal Bar Styles
+  .footer-bottom-bar {
+    background-color: rgba($ciruela-profundo, 0.04);
+    border-top: 1px solid rgba($ciruela-profundo, 0.05);
+    padding: 1.5rem 2rem;
+
+    .bottom-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+      font-size: 0.85rem;
+      opacity: 0.8;
+    }
+
+    .copyright {
+      margin: 0;
+    }
+
+    .legal-links {
+      display: flex;
+      gap: 1.5rem;
+
+      a {
+        color: $ciruela-profundo;
+        text-decoration: none;
+
+        &:hover {
+          text-decoration: underline;
+        }
+      }
+    }
+  }
+}
+
+// Media Queries for Small Screens
+@media (max-width: 768px) {
+  .site-footer {
+    padding-top: 3rem;
+
+    .footer-container {
+      grid-template-columns: 1fr;
+      gap: 2.5rem;
+      padding-bottom: 2rem;
+    }
+
+    .footer-bottom-bar {
+      .bottom-container {
+        flex-direction: column;
+        text-align: center;
+      }
+    }
+  }
+}
