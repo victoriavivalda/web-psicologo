@@ -1,160 +1,109 @@
-<main id="main-content" class="contatti-container">
+<main id="main-content" class="max-w-[1200px] mx-auto px-6 py-12">
   
-  <!-- Section Title Header -->
-  <header class="contatti-header">
-    <h1 i18n="@@contattiTitle">Contatti & Prenotazioni</h1>
-    <p class="contatti-subtitle" i18n="@@contattiSubtitle">
-      Hai domande o vuoi prenotare un primo colloquio conoscitivo? Compila il modulo sottostante o utilizza i canali diretti dello studio nell'oliveto.
-    </p>
+  <header class="text-center max-w-[700px] mx-auto mb-12 flex flex-col gap-3">
+    <h1 class="text-3xl md:text-4xl font-bold text-ciruela">{{ 'CONTATTI.TITLE' | translate }}</h1>
+    <p class="text-base md:text-lg text-ciruela/85 leading-relaxed">{{ 'CONTATTI.SUBTITLE' | translate }}</p>
   </header>
 
-  <div class="contatti-wrapper">
+  <div class="grid grid-cols-1 lg:grid-cols-[0.8fr_1.2fr] gap-16 items-start">
     
-    <!-- Left Column: Direct Practical Info -->
-    <section class="info-sidebar" aria-labelledby="sidebar-heading">
-      <h2 id="sidebar-heading" i18n="@@contattiSidebarHeading">Lo Studio</h2>
-      
-      <div class="info-card">
-        <div class="info-item">
-          <span class="info-icon" aria-hidden="true">📍</span>
+    <!-- Sidebar Details -->
+    <section class="flex flex-col gap-6">
+      <h2 class="text-xl font-bold text-bosque">{{ 'CONTATTI.SIDEBAR_HEADING' | translate }}</h2>
+      <div class="bg-white border border-ciruela/5 rounded-xl p-6 flex flex-col gap-6 shadow-xs">
+        <div class="flex gap-4 items-start">
+          <span class="text-lg bg-salvia/15 p-2 rounded-full leading-none" aria-hidden="true">📍</span>
           <div>
-            <h3 i18n="@@contattiLocTitle">Sede Presenziale</h3>
-            <p i18n="@@contattiLocDesc">Immerso nella quiete dell'oliveto — [Città/Provincia], Italia</p>
+            <h3 class="font-semibold text-ciruela text-base">{{ 'CONTATTI.LOC_TITLE' | translate }}</h3>
+            <p class="text-sm text-ciruela/80 leading-normal">{{ 'CONTATTI.LOC_DESC' | translate }}</p>
           </div>
         </div>
-
-        <div class="info-item">
-          <span class="info-icon" aria-hidden="true">💻</span>
+        <div class="flex gap-4 items-start">
+          <span class="text-lg bg-salvia/15 p-2 rounded-full leading-none" aria-hidden="true">💻</span>
           <div>
-            <h3 i18n="@@contattiOnlineTitle">Consulenza Online</h3>
-            <p i18n="@@contattiOnlineDesc">Disponibile tramite piattaforme video protette ovunque ti trovi nel mondo.</p>
+            <h3 class="font-semibold text-ciruela text-base">{{ 'CONTATTI.ONLINE_TITLE' | translate }}</h3>
+            <p class="text-sm text-ciruela/80 leading-normal">{{ 'CONTATTI.ONLINE_DESC' | translate }}</p>
           </div>
         </div>
-
-        <div class="info-item">
-          <span class="info-icon" aria-hidden="true">✉️</span>
+        <div class="flex gap-4 items-start">
+          <span class="text-lg bg-salvia/15 p-2 rounded-full leading-none" aria-hidden="true">✉️</span>
           <div>
-            <h3>Email</h3>
-            <p><a href="mailto:info@loliveto.it">info&#64;loliveto.it</a></p>
+            <h3 class="font-semibold text-ciruela text-base">Email</h3>
+            <p class="text-sm"><a href="mailto:info@loliveto.it" class="text-bosque hover:underline font-medium">info@loliveto.it</a></p>
           </div>
         </div>
       </div>
-
-      <div class="compliance-note">
-        <p i18n="@@contattiComplianceText">
-          * Ai sensi della legge italiana, tutte le prestazioni sanitarie seguono le linee guida del Codice Deontologico degli Psicologi Italiani.
-        </p>
-      </div>
+      <p class="text-xs text-ciruela/60 leading-relaxed">{{ 'CONTATTI.COMPLIANCE' | translate }}</p>
     </section>
 
-    <!-- Right Column: Accessible Form Context -->
-    <section class="form-section" aria-labelledby="form-heading">
-      <h2 id="form-heading" class="sr-only" i18n="@@contattiFormHeading">Invia un messaggio</h2>
-
-      <!-- Accessible Live Announcement for form success state -->
+    <!-- Contact Form with Validation Styling Hooks -->
+    <section class="bg-white border border-ciruela/5 p-6 md:p-12 rounded-2xl shadow-xs flex flex-col gap-6">
       <div aria-live="polite">
         @if (formSubmitted()) {
-          <div class="success-banner" role="alert">
-            <span class="success-icon" aria-hidden="true">🎉</span>
+          <div class="bg-salvia/15 border-l-4 border-salvia rounded-r-lg p-6 flex gap-4 items-start mb-4" role="alert">
+            <span class="text-2xl" aria-hidden="true">🎉</span>
             <div>
-              <h3 i18n="@@contattiSuccessTitle">Grazie per avermi contattata!</h3>
-              <p i18n="@@contattiSuccessDesc">Il tuo messaggio è stato inviato correttamente. Ti risponderò al più presto, solitamente entro 24-48 ore lavorative.</p>
+              <h3 class="font-bold text-bosque text-base">{{ 'CONTATTI.SUCCESS_TITLE' | translate }}</h3>
+              <p class="text-sm text-ciruela/90 leading-relaxed mt-1">{{ 'CONTATTI.SUCCESS_DESC' | translate }}</p>
             </div>
           </div>
         }
       </div>
 
-      <form #contactForm="ngForm" (ngSubmit)="onSubmit(contactForm)" novalidate class="booking-form">
-        
-        <!-- Name Field -->
-        <div class="form-group">
-          <label for="name" i18n="@@contattiLabelName">Nome e Cognome *</label>
-          <input 
-            type="text" 
-            id="name" 
-            name="name" 
-            required 
-            #nameModel="ngModel"
-            [(ngModel)]="formData.name"
-            [class.input-error]="nameModel.invalid && nameModel.touched"
-            placeholder="Es. Maria Rossi">
+      <form #contactForm="ngForm" (ngSubmit)="onSubmit(contactForm)" novalidate class="flex flex-col gap-6">
+        <div class="flex flex-col gap-1.5">
+          <label for="name" class="font-semibold text-sm text-ciruela">{{ 'CONTATTI.LBL_NAME' | translate }}</label>
+          <input type="text" id="name" name="name" required #nameModel="ngModel" [(ngModel)]="formData.name"
+                 class="p-3 border rounded-lg bg-gray-50 focus:bg-white focus:outline-hidden focus:ring-2 focus:ring-salvia/40 transition-all text-base"
+                 [class.border-red-500]="nameModel.invalid && nameModel.touched" [class.border-ciruela/20]="!nameModel.invalid || !nameModel.touched">
         </div>
 
-        <!-- Email Field -->
-        <div class="form-group">
-          <label for="email" i18n="@@contattiLabelEmail">Indirizzo Email *</label>
-          <input 
-            type="email" 
-            id="email" 
-            name="email" 
-            required 
-            email
-            #emailModel="ngModel"
-            [(ngModel)]="formData.email"
-            [class.input-error]="emailModel.invalid && emailModel.touched"
-            placeholder="maria.rossi@example.com">
+        <div class="flex flex-col gap-1.5">
+          <label for="email" class="font-semibold text-sm text-ciruela">{{ 'CONTATTI.LBL_EMAIL' | translate }}</label>
+          <input type="email" id="email" name="email" required email #emailModel="ngModel" [(ngModel)]="formData.email"
+                 class="p-3 border rounded-lg bg-gray-50 focus:bg-white focus:outline-hidden focus:ring-2 focus:ring-salvia/40 transition-all text-base"
+                 [class.border-red-500]="emailModel.invalid && emailModel.touched" [class.border-ciruela/20]="!emailModel.invalid || !emailModel.touched">
         </div>
 
-        <!-- Pathway Choice Dropdown -->
-        <div class="form-group">
-          <label for="spaceInterest" i18n="@@contattiLabelSpace">Percorso di interesse</label>
-          <select id="spaceInterest" name="spaceInterest" [(ngModel)]="formData.spaceInterest">
-            <option value="chioma" i18n="@@contattiOptChioma">Spazio Chioma (Terapia Quotidiana)</option>
-            <option value="confini" i18n="@@contattiOptConfini">Spazio Oltre i Confini (Supporto Transculturale)</option>
-            <option value="raccolta" i18n="@@contattiOptRaccolta">Spazio Raccolta (Gruppi e Laboratori)</option>
-          </select>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div class="flex flex-col gap-1.5">
+            <label for="spaceInterest" class="font-semibold text-sm text-ciruela">{{ 'CONTATTI.LBL_SPACE' | translate }}</label>
+            <select id="spaceInterest" name="spaceInterest" [(ngModel)]="formData.spaceInterest" class="p-3 border border-ciruela/20 rounded-lg bg-gray-50 text-base">
+              <option value="chioma">{{ 'SPAZI.BADGE_CHIOMA' | translate }}</option>
+              <option value="confini">{{ 'SPAZI.BADGE_CONFINI' | translate }}</option>
+              <option value="raccolta">{{ 'SPAZI.BADGE_RACCOLTA' | translate }}</option>
+            </select>
+          </div>
+
+          <div class="flex flex-col gap-1.5">
+            <label for="langPreference" class="font-semibold text-sm text-ciruela">{{ 'CONTATTI.LBL_LANG' | translate }}</label>
+            <select id="langPreference" name="langPreference" [(ngModel)]="formData.langPreference" class="p-3 border border-ciruela/20 rounded-lg bg-gray-50 text-base">
+              <option value="it">Italiano</option>
+              <option value="es">Español</option>
+              <option value="en">English</option>
+              <option value="fr">Français</option>
+              <option value="pt">Português</option>
+            </select>
+          </div>
         </div>
 
-        <!-- Language Selection Input -->
-        <div class="form-group">
-          <label for="langPreference" i18n="@@contattiLabelLang">Lingua preferita per le sedute</label>
-          <select id="langPreference" name="langPreference" [(ngModel)]="formData.langPreference">
-            <option value="it">Italiano</option>
-            <option value="es">Español</option>
-            <option value="en">English</option>
-            <option value="fr">Français</option>
-          </select>
+        <div class="flex flex-col gap-1.5">
+          <label for="message" class="font-semibold text-sm text-ciruela">{{ 'CONTATTI.LBL_MSG' | translate }}</label>
+          <textarea id="message" name="message" rows="4" required #msgModel="ngModel" [(ngModel)]="formData.message"
+                    class="p-3 border rounded-lg bg-gray-50 focus:bg-white focus:outline-hidden focus:ring-2 focus:ring-salvia/40 transition-all text-base resize-none"
+                    [class.border-red-500]="msgModel.invalid && msgModel.touched" [class.border-ciruela/20]="!msgModel.invalid || !msgModel.touched"></textarea>
         </div>
 
-        <!-- Message Field -->
-        <div class="form-group">
-          <label for="message" i18n="@@contattiLabelMsg">Come posso aiutarti? *</label>
-          <textarea 
-            id="message" 
-            name="message" 
-            rows="5" 
-            required
-            #msgModel="ngModel"
-            [(ngModel)]="formData.message"
-            [class.input-error]="msgModel.invalid && msgModel.touched"
-            placeholder="Scrivi qui una breve descrizione della tua richiesta..."></textarea>
+        <div class="flex items-start gap-3 my-2">
+          <input type="checkbox" id="privacyAccepted" name="privacyAccepted" required [(ngModel)]="formData.privacyAccepted" class="w-4 h-4 mt-1 accent-bosque">
+          <label for="privacyAccepted" class="text-sm leading-relaxed text-ciruela/85" [innerHTML]="'CONTATTI.LBL_PRIVACY' | translate"></label>
         </div>
 
-        <!-- Accessible Privacy Policy Checkbox compliance -->
-        <div class="form-group checkbox-group">
-          <input 
-            type="checkbox" 
-            id="privacyAccepted" 
-            name="privacyAccepted" 
-            required
-            #privacyModel="ngModel"
-            [(ngModel)]="formData.privacyAccepted">
-          <label for="privacyAccepted" i18n="@@contattiLabelPrivacy">
-            Accetto il trattamento dei dati personali secondo la <a routerLink="/privacy-policy" target="_blank">Privacy Policy</a> dello studio. *
-          </label>
-        </div>
-
-        <!-- Submit Button -->
-        <button 
-          type="submit" 
-          class="submit-btn" 
-          [disabled]="contactForm.invalid"
-          i18n="@@contattiSubmitBtn">
-          Invia Messaggio
+        <button type="submit" [disabled]="contactForm.invalid"
+                class="w-full bg-bosque text-white font-semibold p-3.5 rounded-full text-base cursor-pointer hover:bg-ciruela disabled:opacity-40 disabled:cursor-not-allowed focus:outline-hidden focus:ring-2 focus:ring-ciruela focus:ring-offset-2 transition-all">
+          {{ 'CONTATTI.SUBMIT_BTN' | translate }}
         </button>
-
       </form>
     </section>
-
   </div>
 </main>

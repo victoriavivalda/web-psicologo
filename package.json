@@ -5,9 +5,12 @@
     "ng": "ng",
     "start": "ng serve",
     "build": "ng build",
-    "watch": "ng build --watch --configuration development",
+    "watch": "ng build --watch --configuration=development",
     "test": "ng test",
-    "serve:ssr:web-psicologo": "node dist/web-psicologo/server/server.mjs"
+    "serve:ssr:web-psicologo": "node dist/web-psicologo/server/server.mjs",
+    "i18n:extract": "ng extract-i18n --output-path src/locale",
+    "i18n:sync": "node translate-sync.js",
+    "i18n:pipeline": "npm run i18n:extract && npm run i18n:sync"
   },
   "private": true,
   "packageManager": "npm@11.19.1",
@@ -21,6 +24,8 @@
     "@angular/platform-server": "^22.0.0",
     "@angular/router": "^22.0.0",
     "@angular/ssr": "^22.0.4",
+    "@ngx-translate/core": "^18.0.0",
+    "@ngx-translate/http-loader": "^18.0.0",
     "express": "^5.1.0",
     "rxjs": "~7.8.0",
     "tslib": "^2.3.0"
@@ -32,8 +37,11 @@
     "@angular/localize": "^22.1.7",
     "@types/express": "^5.0.1",
     "@types/node": "^20.17.19",
+    "autoprefixer": "^10.6.1",
     "jsdom": "^28.0.0",
+    "postcss": "^8.5.28",
     "prettier": "^3.8.1",
+    "tailwindcss": "^3.4.19",
     "typescript": "~6.0.2",
     "vitest": "^4.0.8"
   }

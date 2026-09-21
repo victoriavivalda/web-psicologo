@@ -1,17 +1,13 @@
-// Paleta de Colores: Profundidad y Vitalidad
-$verde-olivo: #87a987;     // Fondo suave, frescura, bienestar
-$violeta-lavanda: #e3d7ffd; // Fondo suave, introspección, calma
-$ciruela-profundo: #3b1c32; // Tipografía principal (Alto contraste accesible)
-$verde-bosque: #1e3f20;     // Botones y enlaces principales
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
 
 body {
-  margin: 0;
+  @apply bg-[#fdfdfd] text-ciruela antialiased;
   font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-  color: $ciruela-profundo;
-  background-color: #fdfdfd; // Blanco roto orgánico
 }
 
-// Clase global para accesibilidad (Lectores de pantalla)
+// Utilidad global de accesibilidad para lectores de pantalla
 .sr-only {
   position: absolute;
   width: 1px;

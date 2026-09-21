@@ -1,0 +1,15 @@
+<main id="main-content" class="max-w-[800px] mx-auto px-6 py-12 md:py-20 flex flex-col gap-6 text-ciruela">
+  
+  <!-- Header -->
+  <header class="border-b border-salvia/30 pb-4">
+    <h1 class="text-3xl font-bold text-bosque">{{ 'COOKIE.TITLE' | translate }}</h1>
+  </header>
+  
+  <!-- Technical Cookies Disclosure -->
+  <p class="leading-relaxed opacity-90 text-lg" [innerHTML]="'COOKIE.DESC_1' | translate"></p>
+  
+  <!-- Exemption Legal Notice Box -->
+  <div class="bg-salvia/10 border-l-4 border-salvia p-5 rounded-r-xl">
+    <p class="leading-relaxed opacity-90 text-base font-medium" [innerHTML]="'COOKIE.DESC_2' | translate"></p>
+  </div>
+</main>

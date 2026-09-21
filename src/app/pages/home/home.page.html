@@ -1,61 +1,44 @@
-<main id="main-content" class="home-container">
+<main id="main-content" class="max-w-[1200px] mx-auto px-6 py-8 md:py-16">
   
-  <!-- Hero Section: The Invitation -->
-  <section class="hero-section" aria-labelledby="hero-title">
-    <div class="hero-content">
-      <span class="hero-tag" i18n="@@homeHeroTag">Dott.ssa [Nome Cognome] — Psicologa Clinica</span>
-      <h1 id="hero-title" i18n="@@homeHeroTitle">Sotto gli Olivi: Uno Spazio di Ascolto, Resilienza e Rinascita</h1>
-      <p class="hero-description" i18n="@@homeHeroDesc">
-        Benvenuto in un rifugio terapeutico nella natura, pensato per aiutarti a ritrovare la calma, elaborare i momenti di crisi e riscoprire la gioia e la vitalità nel tuo percorso quotidiano.
-      </p>
-      <div class="hero-actions">
-        <a routerLink="/spazi" class="btn btn-primary" i18n="@@homeHeroBtnPrimary">Esplora i Miei Spazi</a>
-        <a routerLink="/contatti" class="btn btn-secondary" i18n="@@homeHeroBtnSecondary">Prenota un Incontro</a>
+  <!-- Hero Section -->
+  <section class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center mb-16" aria-labelledby="hero-title">
+    <div class="flex flex-col gap-6 text-center md:text-left">
+      <span class="text-bosque font-semibold uppercase tracking-wider text-xs md:text-sm">{{ 'HOME.HERO_TAG' | translate }}</span>
+      <h1 id="hero-title" class="text-3xl md:text-5xl font-bold text-ciruela leading-tight">{{ 'HOME.HERO_TITLE' | translate }}</h1>
+      <p class="text-lg text-ciruela/85 leading-relaxed">{{ 'HOME.HERO_DESC' | translate }}</p>
+      <div class="flex flex-wrap gap-4 justify-center md:justify-start mt-2">
+        <a routerLink="/spazi" class="bg-bosque text-white font-semibold px-8 py-3 rounded-full shadow-md hover:-translate-y-0.5 hover:bg-ciruela focus:ring-3 focus:ring-salvia transition-all duration-200">{{ 'HOME.BTN_SPACES' | translate }}</a>
+        <a routerLink="/contatti" class="bg-lavanda/40 text-ciruela font-semibold px-8 py-3 rounded-full border border-ciruela/10 hover:-translate-y-0.5 hover:bg-lavanda/60 focus:ring-3 focus:ring-salvia transition-all duration-200">{{ 'HOME.BTN_CONTACT' | translate }}</a>
       </div>
     </div>
-    <div class="hero-visual" aria-hidden="true">
-      <!-- The designer can use a warm, bright background pattern or photo of the olive grove here -->
-      <div class="visual-fallback-circle">🌿</div>
+    <div class="hidden md:flex justify-center" aria-hidden="true">
+      <div class="w-72 h-72 bg-salvia/15 border-2 border-dashed border-salvia/30 rounded-full flex items-center justify-center text-7xl select-none">🌿</div>
     </div>
   </section>
 
-  <!-- Foundations Section: The Olive Tree Metaphor & Her Background -->
-  <section class="foundation-section" aria-labelledby="foundation-title">
-    <div class="foundation-container">
-      <div class="foundation-text">
-        <h2 id="foundation-title" i18n="@@homeFoundTitle">Le Radici della Solidità, i Frutti del Benessere</h2>
-        <p i18n="@@homeFoundP1">
-          La mia formazione clinica è nata in Argentina e si è consolidata negli anni coordinando il supporto psicologico in contesti internazionali di massima vulnerabilità ed emergenza. Ho accompagnato persone ad attraversare grandi tempeste, e proprio lì ho imparato una verità fondamentale: la capacità umana di guarire e ricostruirsi è immensa.
-        </p>
-        <p i18n="@@homeFoundP2">
-          Come gli ulivi che circondano il mio studio — alberi forti che resistono ai venti per poi tornare a fiorire — metto quella stessa solidità profonda e vitale al servizio dei tuoi obiettivi attuali. Non siamo qui solo per analizzare il dolore, ma per fare spazio alla vita, alla leggerezza e alla crescita personale nel tuo giorno per giorno.
-        </p>
-      </div>
+  <!-- Foundations Section (The Olive Tree Metaphor) -->
+  <section class="bg-gradient-to-br from-white to-lavanda/10 border border-lavanda/20 rounded-2xl p-6 md:p-12 max-w-[900px] mx-auto mb-16 shadow-xs" aria-labelledby="foundation-title">
+    <h2 id="foundation-title" class="text-xl md:text-2xl font-bold text-bosque mb-6">{{ 'HOME.FOUND_TITLE' | translate }}</h2>
+    <div class="flex flex-col gap-4 text-base md:text-lg leading-relaxed text-ciruela/90">
+      <p>{{ 'HOME.FOUND_P1' | translate }}</p>
+      <p>{{ 'HOME.FOUND_P2' | translate }}</p>
     </div>
   </section>
 
-  <!-- Quick Previews: The Split Focus -->
-  <section class="preview-section" aria-labelledby="preview-title">
-    <h2 id="preview-title" class="sr-only" i18n="@@homePreviewTitle">I Nostri Percorsi</h2>
-    <div class="preview-grid">
-      
-      <!-- Card 1: Everyday therapy -->
-      <div class="preview-card card-verde">
-        <div class="card-icon" aria-hidden="true">🟢</div>
-        <h3 i18n="@@homeCard1Title">Terapia Quotidiana</h3>
-        <p i18n="@@homeCard1Desc">Un supporto empatico e vicino per affrontare ansia, stress, transizioni di vita, gestione emotiva o blocchi personali.</p>
-        <a routerLink="/spazi" class="card-link" i18n="@@homeCard1Link">Scopri lo Spazio Chioma &rarr;</a>
-      </div>
+  <!-- Previews Grid -->
+  <section class="grid grid-cols-1 md:grid-cols-2 gap-8">
+    <div class="p-8 rounded-2xl bg-salvia/10 border-t-4 border-salvia flex flex-col gap-4 shadow-xs">
+      <span class="text-3xl" aria-hidden="true">🟢</span>
+      <h3 class="text-xl font-bold text-ciruela">{{ 'HOME.CARD_DAILY_TITLE' | translate }}</h3>
+      <p class="text-ciruela/85 leading-relaxed flex-grow">{{ 'HOME.CARD_DAILY_DESC' | translate }}</p>
+      <a routerLink="/spazi" class="font-semibold text-bosque hover:underline mt-4 inline-block">{{ 'HOME.CARD_DAILY_LINK' | translate }}</a>
+    </div>
 
-      <!-- Card 2: Cross-cultural support -->
-      <div class="preview-card card-violeta">
-        <div class="card-icon" aria-hidden="true">🟣</div>
-        <h3 i18n="@@homeCard2Title">Supporto Oltre i Confini</h3>
-        <p i18n="@@homeCard2Desc">Consulenza transculturale multilingue specializzata per expat, migranti o chiunque stia attraversando un cambiamento di vita geografico.</p>
-        <a routerLink="/spazi" class="card-link" i18n="@@homeCard2Link">Scopri lo Spazio Transculturale &rarr;</a>
-      </div>
-
+    <div class="p-8 rounded-2xl bg-lavanda/20 border-t-4 border-ciruela/20 flex flex-col gap-4 shadow-xs">
+      <span class="text-3xl" aria-hidden="true">🟣</span>
+      <h3 class="text-xl font-bold text-ciruela">{{ 'HOME.CARD_CROSS_TITLE' | translate }}</h3>
+      <p class="text-ciruela/85 leading-relaxed flex-grow">{{ 'HOME.CARD_CROSS_DESC' | translate }}</p>
+      <a routerLink="/spazi" class="font-semibold text-bosque hover:underline mt-4 inline-block">{{ 'HOME.CARD_CROSS_LINK' | translate }}</a>
     </div>
   </section>
-
 </main>

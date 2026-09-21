@@ -1,89 +1,63 @@
-<main id="main-content" class="spazi-container">
+<main id="main-content" class="max-w-[1200px] mx-auto px-6 py-12">
   
-  <!-- Page Header Intro -->
-  <header class="spazi-header">
-    <h1 i18n="@@spaziMainTitle">I Miei Spazi Terapeutici</h1>
-    <p class="spazi-subtitle" i18n="@@spaziMainSubtitle">
-      Proprio come un ulivo, la terapia cresce attraverso diverse espressioni. Ho strutturato tre percorsi dedicati al benessere individuale, alla transizione culturale e alla condivisione comunitaria.
-    </p>
+  <header class="text-center max-w-[800px] mx-auto mb-16 flex flex-col gap-4">
+    <h1 class="text-3xl md:text-4xl font-bold text-ciruela">{{ 'SPAZI.TITLE' | translate }}</h1>
+    <p class="text-lg text-ciruela/85 leading-relaxed">{{ 'SPAZI.SUBTITLE' | translate }}</p>
   </header>
 
-  <!-- Spaces Grid System -->
-  <div class="spaces-showcase">
-
-    <!-- 1. Everyday Therapy (Spazio Chioma) -->
-    <article class="space-article branch-green" aria-labelledby="title-chioma">
-      <div class="space-content">
-        <span class="space-badge" i18n="@@spaziBadgeChioma">Benessere Individuale</span>
-        <h2 id="title-chioma" i18n="@@spaziTitleChioma">Spazio Chioma: La Terapia nel Quotidiano</h2>
-        <p i18n="@@spaziDescChioma">
-          Rappresenta le foglie verdi dell'albero, la parte che respira e interagisce con il mondo giorno per giorno. Questo spazio è aperto a chiunque stia attraversando un momento di difficoltà personale o desideri intraprendere un viaggio profondo di autoconsapevolezza.
-        </p>
-        <ul class="space-features-list">
-          <li i18n="@@spaziFeatureChioma1">Gestione di ansia, stress, panico e sbalzi d'umore.</li>
-          <li i18n="@@spaziFeatureChioma2">Accompagnamento in momenti di lutto, rotture relazionali o transizioni di vita.</li>
-          <li i18n="@@spaziFeatureChioma3">Sviluppo dell'autostima e superamento di blocchi emotivi o professionales.</li>
+  <div class="flex flex-col gap-12">
+    <!-- Space 1 -->
+    <article class="grid grid-cols-1 lg:grid-cols-[1.3fr_0.7fr] gap-8 bg-white border border-ciruela/5 rounded-2xl shadow-xs overflow-hidden hover:-translate-y-1 transition-transform duration-300">
+      <div class="p-6 md:p-12 flex flex-col gap-4">
+        <span class="self-start bg-salvia/15 text-bosque text-xs font-semibold uppercase tracking-wider px-3 py-1 rounded-full">{{ 'SPAZI.BADGE_CHIOMA' | translate }}</span>
+        <h2 class="text-2xl font-bold text-ciruela">{{ 'SPAZI.TITLE_CHIOMA' | translate }}</h2>
+        <p class="text-ciruela/90 leading-relaxed text-base">{{ 'SPAZI.DESC_CHIOMA' | translate }}</p>
+        <ul class="list-disc pl-5 flex flex-col gap-2 text-ciruela/95 my-2">
+          <li>{{ 'SPAZI.FEAT_CHIOMA_1' | translate }}</li>
+          <li>{{ 'SPAZI.FEAT_CHIOMA_2' | translate }}</li>
+          <li>{{ 'SPAZI.FEAT_CHIOMA_3' | translate }}</li>
         </ul>
-        <div class="space-meta-info" i18n="@@spaziMetaChioma">
-          <strong>Modalità:</strong> In studio (nell'oliveto) oppure Online &bull; Sessioni individuali.
-        </div>
+        <div class="mt-4 text-sm p-3 bg-gray-50 border border-dashed border-ciruela/10 rounded-lg text-ciruela/85" [innerHTML]="'SPAZI.META_CHIOMA' | translate"></div>
       </div>
-      <div class="space-visual card-tint-green" aria-hidden="true">
-        <span class="visual-large-icon">🍃</span>
-      </div>
+      <div class="hidden lg:flex bg-salvia/10 items-center justify-center text-6xl" aria-hidden="true">🍃</div>
     </article>
 
-    <!-- 2. Cross-Cultural Support (Spazio Oltre i Confini) -->
-    <article class="space-article branch-violet" aria-labelledby="title-confini">
-      <div class="space-content">
-        <span class="space-badge badge-purple" i18n="@@spaziBadgeConfini">Consulenza Transculturale</span>
-        <h2 id="title-confini" i18n="@@spaziTitleConfini">Spazio Oltre i Confini: Supporto Multilingue</h2>
-        <p i18n="@@spaziDescConfini">
-          Le radici dell'olivo viaggiano attraverso la terra senza temere i confini. Grazie alla mia esperienza internazionale in contesti migratori complessi e alla conoscenza di diverse lingue, offro un rifugio per chi vive lontano da casa.
-        </p>
-        <ul class="space-features-list">
-          <li i18n="@@spaziFeatureConfini1">Elaborazione del trauma da migrazione e dello shock culturale.</li>
-          <li i18n="@@spaziFeatureConfini2">Supporto emotivo per Expatriates (Expat), studenti e lavoratori internazionali.</li>
-          <li i18n="@@spaziFeatureConfini3">Terapia fluida e nativa in Italiano, Spagnolo, Inglese e Francese.</li>
+    <!-- Space 2 -->
+    <article class="grid grid-cols-1 lg:grid-cols-[1.3fr_0.7fr] gap-8 bg-white border border-ciruela/5 rounded-2xl shadow-xs overflow-hidden hover:-translate-y-1 transition-transform duration-300 lg:dir-rtl">
+      <div class="p-6 md:p-12 flex flex-col gap-4 text-left lg:dir-ltr">
+        <span class="self-start bg-lavanda/35 text-ciruela text-xs font-semibold uppercase tracking-wider px-3 py-1 rounded-full">{{ 'SPAZI.BADGE_CONFINI' | translate }}</span>
+        <h2 class="text-2xl font-bold text-ciruela">{{ 'SPAZI.TITLE_CONFINI' | translate }}</h2>
+        <p class="text-ciruela/90 leading-relaxed text-base">{{ 'SPAZI.DESC_CONFINI' | translate }}</p>
+        <ul class="list-disc pl-5 flex flex-col gap-2 text-ciruela/95 my-2">
+          <li>{{ 'SPAZI.FEAT_CONFINI_1' | translate }}</li>
+          <li>{{ 'SPAZI.FEAT_CONFINI_2' | translate }}</li>
+          <li>{{ 'SPAZI.FEAT_CONFINI_3' | translate }}</li>
         </ul>
-        <div class="space-meta-info" i18n="@@spaziMetaConfini">
-          <strong>Modalità:</strong> Online in tutto il mondo o Presenziale in Italia.
-        </div>
+        <div class="mt-4 text-sm p-3 bg-gray-50 border border-dashed border-ciruela/10 rounded-lg text-ciruela/85" [innerHTML]="'SPAZI.META_CONFINI' | translate"></div>
       </div>
-      <div class="space-visual card-tint-violet" aria-hidden="true">
-        <span class="visual-large-icon">🌍</span>
-      </div>
+      <div class="hidden lg:flex bg-lavanda/25 items-center justify-center text-6xl" aria-hidden="true">🌍</div>
     </article>
 
-    <!-- 3. Group Workshops (Spazio Raccolta) -->
-    <article class="space-article branch-green" aria-labelledby="title-raccolta">
-      <div class="space-content">
-        <span class="space-badge" i18n="@@spaziBadgeRaccolta">Gruppi e Condivisione</span>
-        <h2 id="title-raccolta" i18n="@@spaziTitleRaccolta">Spazio Raccolta: Laboratori di Resilienza</h2>
-        <p i18n="@@spaziDescRaccolta">
-          Rappresenta il momento della raccolta dei frutti, dove l'esperienza del singolo si unisce alla forza della comunità. Qui porto il mio solido cimento nella coordinazione di gruppi in situazioni vulnerabili, trasformandolo in un'attività dinamica e vitale.
-        </p>
-        <ul class="space-features-list">
-          <li i18n="@@spaziFeatureRaccolta1">Cerchi di parola e condivisione per l'elaborazione di esperienze complesse.</li>
-          <li i18n="@@spaziFeatureRaccolta2">Workshop pratici sulla resilienza emotiva e la regolazione dello stress.</li>
-          <li i18n="@@spaziFeatureRaccolta3">Incontri di gruppo immersi nella quiete naturale dell'oliveto.</li>
+    <!-- Space 3 -->
+    <article class="grid grid-cols-1 lg:grid-cols-[1.3fr_0.7fr] gap-8 bg-white border border-ciruela/5 rounded-2xl shadow-xs overflow-hidden hover:-translate-y-1 transition-transform duration-300">
+      <div class="p-6 md:p-12 flex flex-col gap-4">
+        <span class="self-start bg-salvia/15 text-bosque text-xs font-semibold uppercase tracking-wider px-3 py-1 rounded-full">{{ 'SPAZI.BADGE_RACCOLTA' | translate }}</span>
+        <h2 class="text-2xl font-bold text-ciruela">{{ 'SPAZI.TITLE_RACCOLTA' | translate }}</h2>
+        <p class="text-ciruela/90 leading-relaxed text-base">{{ 'SPAZI.DESC_RACCOLTA' | translate }}</p>
+        <ul class="list-disc pl-5 flex flex-col gap-2 text-ciruela/95 my-2">
+          <li>{{ 'SPAZI.FEAT_RACCOLTA_1' | translate }}</li>
+          <li>{{ 'SPAZI.FEAT_RACCOLTA_2' | translate }}</li>
+          <li>{{ 'SPAZI.FEAT_RACCOLTA_3' | translate }}</li>
         </ul>
-        <div class="space-meta-info" i18n="@@spaziMetaRaccolta">
-          <strong>Modalità:</strong> Incontri di gruppo periodici in presenza e online.
-        </div>
+        <div class="mt-4 text-sm p-3 bg-gray-50 border border-dashed border-ciruela/10 rounded-lg text-ciruela/85" [innerHTML]="'SPAZI.META_RACCOLTA' | translate"></div>
       </div>
-      <div class="space-visual card-tint-green" aria-hidden="true">
-        <span class="visual-large-icon">👥</span>
-      </div>
+      <div class="hidden lg:flex bg-salvia/10 items-center justify-center text-6xl" aria-hidden="true">👥</div>
     </article>
-
   </div>
 
-  <!-- Final Call to Action -->
-  <section class="spazi-cta" aria-label="Book an appointment block">
-    <h3 i18n="@@spaziCtaTitle">Senti il bisogno di fare spazio al tuo benessere?</h3>
-    <p i18n="@@spaziCtaDesc">Se non sai quale percorso si adatta meglio alla tua situazione attuale, possiamo valutarlo insieme durante un primo contatto.</p>
-    <a routerLink="/contatti" class="btn-cta" i18n="@@spaziCtaBtn">Contattami Ora</a>
+  <section class="text-center bg-gradient-to-br from-salvia/15 to-lavanda/25 p-8 md:p-16 rounded-2xl mt-16 flex flex-col items-center gap-4">
+    <h3 class="text-2xl font-bold text-bosque">{{ 'SPAZI.CTA_TITLE' | translate }}</h3>
+    <p class="max-w-[600px] leading-relaxed text-base">{{ 'SPAZI.CTA_DESC' | translate }}</p>
+    <a routerLink="/contatti" class="bg-ciruela text-white font-semibold px-10 py-3.5 rounded-full shadow-lg hover:bg-bosque hover:-translate-y-0.5 transition-all duration-200 mt-4">{{ 'SPAZI.CTA_BTN' | translate }}</a>
   </section>
-
 </main>

@@ -1,6 +1,8 @@
-import { Component, signal } from '@angular/core';
+import { Component, signal, inject } from '@angular/core';
 import { CommonModule } from '@angular/common';
-import { RouterModule } from '@angular/router';
+import { RouterModule, Router, NavigationEnd } from '@angular/router';
+import { TranslatePipe, TranslateService } from '@ngx-translate/core';
+import { filter } from 'rxjs/operators';
 
 interface Language {
   code: string;
@@ -10,7 +12,7 @@ interface Language {
 @Component({
   selector: 'app-navbar',
   standalone: true,
-  imports: [CommonModule, RouterModule],
+  imports: [CommonModule, RouterModule, TranslatePipe],
   templateUrl: './navbar.html',
   styleUrls: ['./navbar.scss']
 })
@@ -22,30 +24,47 @@ export class Navbar {
     { code: 'it', label: 'Italiano' },
     { code: 'es', label: 'Español' },
     { code: 'en', label: 'English' },
-    { code: 'fr', label: 'Français' }
+    { code: 'fr', label: 'Français' },
+    { code: 'pt', label: 'Português' }
   ];
 
-  get currentLocale(): string {
-    if (typeof window !== 'undefined') {
-      const paths = window.location.pathname.split('/');
-      return this.languages.some(lang => lang.code === paths[1]) ? paths[1] : 'it';
-    }
-    return 'it';
+  private translate = inject(TranslateService);
+  private router = inject(Router);
+
+  constructor() {
+    // Cierra el menú móvil de forma automatizada al detectar cambio de ruta exitoso
+    this.router.events.pipe(
+      filter(event => event instanceof NavigationEnd)
+    ).subscribe(() => {
+      this.closeMenus();
+    });
+  }
+
+  switchLanguage(langCode: string): void {
+    this.translate.use(langCode);
+    this.isLangDropdownOpen.set(false);
+    
+    setTimeout(() => {
+      this.isMobileMenuOpen.set(false);
+    }, 150);
   }
 
   get currentLanguageLabel(): string {
-    return this.languages.find(lang => lang.code === this.currentLocale)?.label || 'Italiano';
+    // 🌟 En v18 leemos las señales llamándolas como funciones ()
+    const activeLang = this.translate.currentLang() || this.translate.fallbackLang() || 'it';
+    return this.languages.find(lang => lang.code === activeLang)?.label || 'Italiano';
   }
 
-  toggleMobileMenu() {
-    this.isMobileMenuOpen.update(val => !val);
+  toggleMobileMenu(): void {
+    this.isMobileMenuOpen.update(state => !state);
+    this.isLangDropdownOpen.set(false);
   }
 
-  toggleLangDropdown() {
-    this.isLangDropdownOpen.update(val => !val);
+  toggleLangDropdown(): void {
+    this.isLangDropdownOpen.update(state => !state);
   }
 
-  closeMenus() {
+  closeMenus(): void {
     this.isMobileMenuOpen.set(false);
     this.isLangDropdownOpen.set(false);
   }

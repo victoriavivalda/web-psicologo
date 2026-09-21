@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://sitemaps.org">
+  <url>
+    <loc>https://loliveto.it</loc>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://loliveto.itspazi</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://loliveto.itcontatti</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://loliveto.itprivacy-policy</loc>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://loliveto.itcookie-policy</loc>
+    <priority>0.3</priority>
+  </url>
+</urlset>
