@@ -1,4 +1,18 @@
 {
+  "SEO": {
+    "HOME": {
+      "TITLE": "Home | L'Oliveto",
+      "DESC": "Dott.ssa Marilen Oscinalde — Psicologa Clinica"
+    },    
+    "SPACES": {
+      "TITLE": "Percorsi Terapeutici | L'Oliveto",
+      "DESC": "L'accompagnamento psicologico si adatta alle esigenze specifiche di ogni persona. Ho strutturato due opzioni di cura dedicate al benessere individuale e all'adattamento culturale."
+    },
+    "CONTACT": {
+      "TITLE": "Contatti & Prenotazioni | L'Oliveto",
+      "DESC": "Hai domande o vuoi prenotare un primer colloquio conoscitivo? Compila il modulo sottostante o utilizza i canali diretti dello studio."
+    }
+  },
   "NAV": {
     "HOME": "Home",
     "SPACES": "Servizi",
@@ -30,7 +44,7 @@
   },
   "SPAZI": {
     "TITLE": "Percorsi Terapeutici",
-    "SUBTITLE": "La psicoterapia si adatta alle esigenze specifiche di ogni persona. Ho strutturato due modalità di intervento dedicate al benessere individuale e all'adattamento culturale.",
+    "SUBTITLE": "L'accompagnamento psicologico si adatta alle esigenze specifiche di ogni persona. Ho strutturato due opzioni di cura dedicate al benessere individuale e all'adattamento culturale.",
     "BADGE_CHIOMA": "Benessere Individuale",
     "TITLE_CHIOMA": "Terapia Individuale: Supporto nel Quotidiano",
     "DESC_CHIOMA": "Questa modalità di intervento è rivolta a chiunque stia attraversando un momento di difficoltà personale o desideri intraprendere un percorso approfondito di autoconsapevolezza.",

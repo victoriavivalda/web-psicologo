@@ -41,8 +41,8 @@ export class SeoService {
   }
 
   private applyMetaTags() {
-    const titleKey = `SEO.${this.currentPageKey}_TITLE`;
-    const descKey = `SEO.${this.currentPageKey}_DESC`;
+    const titleKey = `SEO.${this.currentPageKey}.TITLE`;
+    const descKey = `SEO.${this.currentPageKey}.DESC`;
 
     this.translate.get([titleKey, descKey]).subscribe(translations => {
       // Set Document Tab Title

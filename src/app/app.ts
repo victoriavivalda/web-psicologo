@@ -11,6 +11,6 @@ import { SeoService } from './services/seo.service';
   styleUrl: './app.scss'
 })
 export class App {
-  constructor(private seo: SeoService) {} // Instantiates tracking loops cleanly
+  constructor(private seo: SeoService) {} 
   protected readonly title = signal('web-psicologo');
 }

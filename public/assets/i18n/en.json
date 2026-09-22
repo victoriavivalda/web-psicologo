@@ -1,4 +1,18 @@
 {
+  "SEO": {
+    "HOME": {
+      "TITLE": "Home — L'Oliveto",
+      "DESC": "Dott.ssa Marilen Oscinalde — Clinical Psychologist. A professional therapeutic space to support you on your daily journey."
+    },    
+    "SPACES": {
+      "TITLE": "Therapeutic Paths — L'Oliveto",
+      "DESC": "Psychological accompaniment adapts to each individual's specific needs. I provide two options focused on individual well-being and cultural adaptation."
+    },
+    "CONTACT": {
+      "TITLE": "Contact & Bookings — L'Oliveto",
+      "DESC": "Do you have any questions or want to book an initial consultation? Fill out the form below or use the practice's direct communication channels."
+    }
+  },
   "NAV": {
     "HOME": "Home",
     "SPACES": "Services",
@@ -30,7 +44,7 @@
   },
   "SPAZI": {
     "TITLE": "Therapeutic Paths",
-    "SUBTITLE": "Psychotherapy adapts to each individual's specific needs. I provide two main types of intervention focused on individual well-being and cultural adaptation.",
+    "SUBTITLE": "Psychological accompaniment adapts to each individual's specific needs. I provide two options focused on individual well-being and cultural adaptation.",
     "BADGE_CHIOMA": "Individual Well-being",
     "TITLE_CHIOMA": "Individual Therapy: Daily Support",
     "DESC_CHIOMA": "This type of intervention is intended for anyone experiencing personal difficulties or wishing to begin an in-depth process of self-awareness.",

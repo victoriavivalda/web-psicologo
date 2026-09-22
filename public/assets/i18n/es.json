@@ -1,4 +1,18 @@
 {
+  "SEO": {
+    "HOME": {
+      "TITLE": "Inicio — L'Oliveto",
+      "DESC": "Dott.ssa Marilen Oscinalde — Psicóloga Clínica. Un espacio terapéutico profesional para apoyarte en tu camino diario."
+    },    
+    "SPACES": {
+      "TITLE": "Procesos Terapéuticos — L'Oliveto",
+      "DESC": "El acompañamiento psicológico se adapta a las necesidades específicas de cada persona. He estructurado dos opciones de atención dedicadas al bienestar individual y la adaptación cultural."
+    },
+    "CONTACT": {
+      "TITLE": "Contacto & Reservas — L'Oliveto",
+      "DESC": "¿Tienes preguntas o quieres reservar una primera sesión informativa? Completa el formulario o utiliza los canales directos de la consulta."
+    }
+  },
   "NAV": {
     "HOME": "Inicio",
     "SPACES": "Servicios",
@@ -30,7 +44,7 @@
   },
   "SPAZI": {
     "TITLE": "Procesos Terapéuticos",
-    "SUBTITLE": "La psicoterapia se adapta a las necesidades específicas de cada persona. He estructurado dos modalidades de intervención dedicadas al bienestar individual y la adaptación cultural.",
+    "SUBTITLE": "El acompañamiento psicológico se adapta a las necesidades específicas de cada persona. He estructurado dos opciones de atención dedicadas al bienestar individual y la adaptación cultural.",
     "BADGE_CHIOMA": "Bienestar Individual",
     "TITLE_CHIOMA": "Terapia Individual: Apoyo en el Día a Día",
     "DESC_CHIOMA": "Esta modalidad de intervención está dirigida a cualquier persona que atraviese una dificultad personal o desee iniciar un proceso profundo de autoconocimiento.",
