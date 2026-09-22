@@ -1,5 +1,5 @@
 import { ApplicationConfig, provideBrowserGlobalErrorListeners } from '@angular/core';
-import { provideRouter, TitleStrategy } from '@angular/router'; // 🎓 Se añade 'TitleStrategy'
+import { provideRouter, TitleStrategy, withInMemoryScrolling } from '@angular/router'; // 🎓 Se añade 'TitleStrategy' y 'withInMemoryScrolling'
 import { provideClientHydration } from '@angular/platform-browser';
 import { provideHttpClient } from '@angular/common/http';
 import { provideTranslateService } from '@ngx-translate/core';
@@ -11,7 +11,10 @@ import { CustomTitleStrategy } from './services/title-strategy.service'; // 🎓
 export const appConfig: ApplicationConfig = {
   providers: [
     provideBrowserGlobalErrorListeners(),
-    provideRouter(routes), 
+    provideRouter(
+      routes,
+      withInMemoryScrolling({ scrollPositionRestoration: 'enabled' })
+    ), 
     provideClientHydration(),
     provideHttpClient(), 
     provideTranslateService({
