@@ -2,10 +2,22 @@
   <div class="max-w-[1200px] mx-auto px-6 pb-12 grid grid-cols-1 md:grid-cols-[2fr_1fr_1fr] gap-12">
     
     <div class="flex flex-col gap-4">
-      <div class="flex items-center gap-2 text-xl font-bold text-bosque"><span>🌿</span> L'Oliveto</div>
+      <a routerLink="/" class="flex items-center gap-2 text-xl font-bold text-bosque">
+        <span aria-hidden="true" class="relative h-16 w-16 block">
+          <img 
+            [ngSrc]="'images/favicon-192.png'" 
+            fill
+            priority
+            alt="Logo de Psicologa Marilen Oscinalde" 
+            class="object-cover"
+          />
+        </span>
+        <span>L'Oliveto</span>
+      </a>
+
       <p class="leading-relaxed opacity-85 max-w-[400px] text-sm md:text-base">{{ 'FOOTER.TAGLINE' | translate }}</p>
       <div class="mt-4 p-4 bg-lavanda/25 border-l-3 border-salvia rounded-r-lg flex flex-col gap-1.5 text-xs leading-relaxed opacity-90">
-        <p><strong>Dott.ssa [Nome]</strong></p>
+        <p><strong>Dott.ssa Marilen Oscinalde</strong></p>
         <p>{{ 'FOOTER.ALBO' | translate }}</p>
         <p>P.IVA: IT01234567890</p>
       </div>

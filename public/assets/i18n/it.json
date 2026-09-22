@@ -6,14 +6,14 @@
   },
   "FOOTER": {
     "TAGLINE": "Uno spazio terapeutico profondo e vitale per coltivare la resilienza nel quotidiano.",
-    "ALBO": "Psicologa Clinica | Iscritta all'Albo degli Psicologi della Regione [Regione], N° [Numero].",
+    "ALBO": "Psicologa Clinica | Iscritta all'Albo degli Psicologi della Regione Perugia, N° [Numero].",
     "HEADING_SPACES": "Esplora gli spazi",
     "HEADING_CONTACT": "Contatti",
-    "STUDIO_LOC": "Studio nell'Oliveto — [Città], Italia",
+    "STUDIO_LOC": "Studio nell'Oliveto — Perugia, Italia",
     "ONLINE_LOC": "Disponibile anche per consulenze Online"
   },
   "HOME": {
-    "HERO_TAG": "Dott.ssa [Nome Cognome] — Psicologa Clinica",
+    "HERO_TAG": "Dott.ssa Marilen Oscinalde — Psicologa Clinica",
     "HERO_TITLE": "Sotto gli Olivi: Uno Spazio di Ascolto, Resilienza e Rinascita",
     "HERO_DESC": "Benvenuto in un rifugio terapeutico nella natura, pensato per aiutarti a ritrovare la calma, elaborare i momenti di crisi e riscoprire la gioia e la vitalità nel tuo percorso quotidiano.",
     "BTN_SPACES": "Esplora i Miei Spazi",
@@ -61,7 +61,7 @@
     "SUBTITLE": "Hai domande o vuoi prenotare un primo colloquio conoscitivo? Compila il modulo sottostante o utilizza i canali diretti dello studio nell'oliveto.",
     "SIDEBAR_HEADING": "Lo Studio",
     "LOC_TITLE": "Sede Presenziale",
-    "LOC_DESC": "Immerso nella quiete dell'oliveto — [Città], Italia",
+    "LOC_DESC": "Immerso nella quiete dell'oliveto — Perugia, Italia",
     "ONLINE_TITLE": "Consulenza Online",
     "ONLINE_DESC": "Disponibile tramite piattaforme video protette ovunque ti trovi nel mondo.",
     "COMPLIANCE": "* Ai sensi della legge italiana, tutte le prestazioni sanitarie seguono le lineeeguida del Codice Deontologico degli Psicologi Italiani.",
@@ -78,7 +78,7 @@
   "PRIVACY": {
   "TITLE": "Privacy Policy",
   "TITOLARE_TITLE": "1. Titolare del Trattamento",
-  "TITOLARE_DESC": "Il Titolare del trattamento è la Dott.ssa [Nome Cognome], con studio in [Città, Provincia], P.IVA: IT01234567890, iscritta all'Albo degli Psicologi della Regione [Regione], N° [Numero]. Email: info@loliveto.it.",
+  "TITOLARE_DESC": "Il Titolare del trattamento è la Dott.ssa Marilen Oscinalde, con studio in Perugia, P.IVA: IT01234567890, iscritta all'Albo degli Psicologi della Regione Perugia, N° [Numero]. Email: info@loliveto.it.",
   "DATI_TITLE": "2. Nessuna Raccolta o Trattamento di Dati",
   "DATI_DESC": "Questo sito web ha un carattere esclusivamente informativo. Non è presente alcun modulo di database, non vengono memorizzati i messaggi inviati tramite email, né vengono profilati o tracciati gli utenti in alcun modo. I dati di navigazione generici (es. indirizzo IP) vengono gestiti in forma anonima e temporanea dall'infrastruttura di hosting (Netlify) esclusivamente per garantire la sicurezza del sito.",
   "FINALITA_TITLE": "3. Finalità",

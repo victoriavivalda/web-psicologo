@@ -3,7 +3,15 @@
     
     <!-- Logo -->
     <a routerLink="/" class="flex items-center gap-2 text-bosque font-bold text-xl z-50 no-underline">
-      <span aria-hidden="true">🌿</span>
+      <span aria-hidden="true" class="relative h-16 w-16 block">
+        <img 
+          [ngSrc]="'images/favicon-192.png'" 
+          fill
+          priority
+          alt="Logo de Psicologa Marilen Oscinalde" 
+          class="object-cover"
+        />
+      </span>
       <span>L'Oliveto</span>
     </a>
 

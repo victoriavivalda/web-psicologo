@@ -6,14 +6,14 @@
   },
   "FOOTER": {
     "TAGLINE": "Un espacio terapéutico profundo y vital para cultivar la resiliencia en lo cotidiano.",
-    "ALBO": "Psicóloga Clínica | Matriculada en el Colegio de Psicólogos de la Región de [Región], N° [Número].",
+    "ALBO": "Psicóloga Clínica | Matriculada en el Colegio de Psicólogos de la Región de Perugia, N° [Número].",
     "HEADING_SPACES": "Explora los espacios",
     "HEADING_CONTACT": "Contacto",
-    "STUDIO_LOC": "Consultorio en el Olivar — [Ciudad], Italia",
+    "STUDIO_LOC": "Consultorio en el Olivar — Perugia, Italia",
     "ONLINE_LOC": "Disponible también para consultas Online"
   },
   "HOME": {
-    "HERO_TAG": "Dra. [Nombre Apellido] — Psicóloga Clínica",
+    "HERO_TAG": "Dra. Marilen Oscinalde — Psicóloga Clínica",
     "HERO_TITLE": "Bajo los Olivos: Un Espacio de Escucha, Resiliencia y Renacimiento",
     "HERO_DESC": "Bienvenido a un refugio terapéutico en la naturaleza, diseñado para ayudarte a encontrar la calma, procesar momentos de crisis y redescubrir la alegría y la vitalidad en tu camino cotidiano.",
     "BTN_SPACES": "Explora mis Espacios",
@@ -61,7 +61,7 @@
     "SUBTITLE": "¿Tenés dudas o querés reservar una primera sesión informativa? Completá el formulario a continuación o utilizá los canales directos del consultorio en el olivar.",
     "SIDEBAR_HEADING": "El Consultorio",
     "LOC_TITLE": "Sede Presencial",
-    "LOC_DESC": "Inmerso en la quietud del olivar — [Ciudad], Italia",
+    "LOC_DESC": "Inmerso en la quietud del olivar — Perugia, Italia",
     "ONLINE_TITLE": "Consulta Online",
     "ONLINE_DESC": "Disponible a través de plataformas de video protegidas estés donde estés en el mundo.",
     "COMPLIANCE": "* Conforme a la legislación italiana, todas las prestaciones de salud siguen las directrices del Código Deontológico de los Psicólogos Italianos.",
@@ -78,7 +78,7 @@
   "PRIVACY": {
     "TITLE": "Política de Privacidad",
     "TITOLARE_TITLE": "1. Responsable del Tratamiento",
-    "TITOLARE_DESC": "El Responsable del tratamiento es la Dra. [Nombre Apellido], con consultorio en [Ciudad, Provincia], P.IVA: IT01234567890, matriculada en el Colegio de Psicólogos de la Región de [Región], N° [Número]. Email: info@loliveto.it.",
+    "TITOLARE_DESC": "El Responsable del tratamiento es la Dra. Marilen Oscinalde, con consultorio en Perugia, P.IVA: IT01234567890, matriculada en el Colegio de Psicólogos de la Región de Perugia, N° [Número]. Email: info@loliveto.it.",
     "DATI_TITLE": "2. Sin Recogida ni Tratamiento de Datos",
     "DATI_DESC": "Este sitio web tiene un carácter exclusivamente informativo. No cuenta con bases de datos, no almacena los mensajes enviados por correo electrónico, ni perfila o rastrea a los usuarios de ninguna manera. Los datos técnicos de navegación genéricos (ej. dirección IP) son gestionados de forma anónima y temporal por la infraestructura de alojamiento (Netlify) exclusivamente para garantizar la seguridad del sitio.",
     "FINALITA_TITLE": "3. Finalidad",

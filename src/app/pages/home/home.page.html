@@ -11,13 +11,23 @@
         <a routerLink="/contatti" class="bg-lavanda/40 text-ciruela font-semibold px-8 py-3 rounded-full border border-ciruela/10 hover:-translate-y-0.5 hover:bg-lavanda/60 focus:ring-3 focus:ring-salvia transition-all duration-200">{{ 'HOME.BTN_CONTACT' | translate }}</a>
       </div>
     </div>
-    <div class="hidden md:flex justify-center" aria-hidden="true">
-      <div class="w-72 h-72 bg-salvia/15 border-2 border-dashed border-salvia/30 rounded-full flex items-center justify-center text-7xl select-none">🌿</div>
+<div class="hidden md:flex justify-center" aria-hidden="true">
+  <!-- El contenedor mantiene su tamaño original (w-72 h-72) y añade overflow-hidden -->
+  <div class="w-72 h-72 bg-salvia/15 border-2 border-dashed border-salvia/30 rounded-full flex items-center justify-center text-7xl select-none overflow-hidden">
+    
+    <img 
+      ngSrc="images/olivar.jpg" 
+      width="400" 
+      height="300" 
+      alt="Foto del olivar donde esta el consultorio"
+      class="w-full h-full rounded-full object-cover"
+    >
+      </div>
     </div>
   </section>
 
   <!-- Foundations Section (The Olive Tree Metaphor) -->
-  <section class="bg-gradient-to-br from-white to-lavanda/10 border border-lavanda/20 rounded-2xl p-6 md:p-12 max-w-[900px] mx-auto mb-16 shadow-xs" aria-labelledby="foundation-title">
+  <section class="bg-gradient-to-br from-white to-lavanda/10 border border-lavanda/20 rounded-2xl p-6 md:p-12 max-w-7xl mx-auto mb-16 shadow-xs" aria-labelledby="foundation-title">
     <h2 id="foundation-title" class="text-xl md:text-2xl font-bold text-bosque mb-6">{{ 'HOME.FOUND_TITLE' | translate }}</h2>
     <div class="flex flex-col gap-4 text-base md:text-lg leading-relaxed text-ciruela/90">
       <p>{{ 'HOME.FOUND_P1' | translate }}</p>
@@ -28,14 +38,12 @@
   <!-- Previews Grid -->
   <section class="grid grid-cols-1 md:grid-cols-2 gap-8">
     <div class="p-8 rounded-2xl bg-salvia/10 border-t-4 border-salvia flex flex-col gap-4 shadow-xs">
-      <span class="text-3xl" aria-hidden="true">🟢</span>
       <h3 class="text-xl font-bold text-ciruela">{{ 'HOME.CARD_DAILY_TITLE' | translate }}</h3>
       <p class="text-ciruela/85 leading-relaxed flex-grow">{{ 'HOME.CARD_DAILY_DESC' | translate }}</p>
       <a routerLink="/spazi" class="font-semibold text-bosque hover:underline mt-4 inline-block">{{ 'HOME.CARD_DAILY_LINK' | translate }}</a>
     </div>
 
     <div class="p-8 rounded-2xl bg-lavanda/20 border-t-4 border-ciruela/20 flex flex-col gap-4 shadow-xs">
-      <span class="text-3xl" aria-hidden="true">🟣</span>
       <h3 class="text-xl font-bold text-ciruela">{{ 'HOME.CARD_CROSS_TITLE' | translate }}</h3>
       <p class="text-ciruela/85 leading-relaxed flex-grow">{{ 'HOME.CARD_CROSS_DESC' | translate }}</p>
       <a routerLink="/spazi" class="font-semibold text-bosque hover:underline mt-4 inline-block">{{ 'HOME.CARD_CROSS_LINK' | translate }}</a>

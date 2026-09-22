@@ -1,11 +1,105 @@
 <!doctype html>
-<html lang="en">
+<html lang="it"> 
 <head>
   <meta charset="utf-8">
-  <title>WebPsicologo</title>
+  <title>L'Olivo | Spazio di Ascolto, Resilienza e Rinascita | Psicóloga Marilen Oscinalde</title>
   <base href="/">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  
+  <!-- 🔍 CONFIGURACIÓN DE CRITICAL SEO PARA GOOGLE -->
+  <meta name="description" content="Un ambiente professionale e accogliente dedicato al benessere emotivo, all'autoconsapevolezza e alla salute mentale. Prenota la tua consulenza con la Dott.ssa Marilen Oscinalde.">
+  <meta name="robots" content="index, follow"> <!-- Indica a Google que indexe y siga tu web -->
+  <link rel="canonical" href="https://netlify.app"> <!-- Tu dominio principal -->
+
+  <!-- 🌐 FAVICONS ESTÁNDAR (Escritorio y Google Móvil) -->
+  <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="48x48" href="images/favicon-48.png">
+  <link rel="icon" type="image/png" sizes="96x96" href="images/favicon-96.png">
+
+  <!-- 🍏 APPLE (iPhone, iPad, Mac - Pantalla de inicio) -->
+  <link rel="apple-touch-icon" sizes="180x180" href="images/favicon-180.png">
+
+  <!-- 🤖 ANDROID / GOOGLE CHROME -->
+  <link rel="icon" type="image/png" sizes="192x192" href="images/favicon-192.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="images/favicon512.png">
+
+  <!-- 📲 ETIQUETAS OPEN GRAPH (WhatsApp, Facebook, LinkedIn) -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://marilenoscinalde-psicologa.netlify.app">
+  <meta property="og:title" content="Marilen Oscinalde Psicóloga">
+  <meta property="og:description" content="Un entorno profesional y cálido dedicado al bienestar emocional, el autoconocimiento y la salud mental. Agenda tu consulta con Marilen Oscinalde.">
+  <meta property="og:image" content="https://marilenoscinalde-psicologa.netlify.app/images/og-logo.png"> 
+  <meta property="og:image:secure_url" content="https://marilenoscinalde-psicologa.netlify.app/images/og-logo.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="655">
+  <meta property="og:image:alt" content="Logotipo de L'Olivo Espacio Terapéutico de la Psicologa Marilen Oscinalde - Iniciales M y O entrelazadas de forma sutil con frutos de olivo en tonos violeta y verde">
+
+  <!-- 🐦 X / TWITTER CARDS -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Marilen Oscinalde Psicóloga">
+  <meta name="twitter:description" content="Un entorno profesional y cálido dedicado al bienestar emocional, el autoconocimiento y la salud mental. Agenda tu consulta con Marilen Oscinalde.">
+  <meta name="twitter:image" content="https://marilenoscinalde-psicologa.netlify.app/images/og-image.png">
+
+  <!-- 🩺 DATOS ESTRUCTURADOS (Schema JSON-LD) PARA CONSULTORIOS MÉDICOS / PSICÓLOGOS -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MedicalBusiness", 
+    "name": "L'Olivo | Espacio Terapéutico",
+    "alternateName": "Psicóloga Marilen Oscinalde",
+    "image": "https://marilenoscinalde-psicologa.netlify.app/images/favicon-48.png",
+    "@id": "https://marilenoscinalde-psicologa.netlify.app/#medicalbusiness",
+    "url": "https://marilenoscinalde-psicologa.netlify.app/",
+    "telephone": "+54911XXXXXX", 
+    "priceRange": "$$", 
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Tu Dirección 123", 
+      "addressLocality": "Buenos Aires",
+      "addressRegion": "CABA",
+      "postalCode": "1000",
+      "addressCountry": "AR"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": -34.6037, 
+      "longitude": -58.3816
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "opens": "08:00",
+        "closes": "18:00"
+      }
+    ],
+    "medicalSpecialty": "Psychiatric",
+    "provider": {
+      "@type": "Person",
+      "name": "Marilen Oscinalde",
+      "jobTitle": "Psicóloga",
+      "alumniOf": "Universidad Donde Te Graduaste" 
+    }
+  }
+  </script>
+  
+    <script>
+    (function() {
+      var link = document.createElement('link');
+      link.rel = 'canonical';
+      link.href = window.location.protocol + '//' + window.location.hostname + window.location.pathname;
+      document.head.appendChild(link);
+    })();
+  </script>
+
 </head>
 <body>
   <app-root></app-root>

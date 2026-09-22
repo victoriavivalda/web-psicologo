@@ -6,14 +6,14 @@
   },
   "FOOTER": {
     "TAGLINE": "Un espace thérapeutique profond et vital pour cultiver la résilience au quotidien.",
-    "ALBO": "Psychologue Clinicienne | Inscrite à l'Ordre des Psychologues de la Région de [Région], N° [Numéro].",
+    "ALBO": "Psychologue Clinicienne | Inscrite à l'Ordre des Psychologues de la Région de Perugia, N° [Numéro].",
     "HEADING_SPACES": "Explorer les espaces",
     "HEADING_CONTACT": "Contact",
-    "STUDIO_LOC": "Cabinet dans l'Oliveraie — [Ville], Italie",
+    "STUDIO_LOC": "Cabinet dans l'Oliveraie — Perugia, Italie",
     "ONLINE_LOC": "Disponible également pour des consultations en Ligne"
   },
   "HOME": {
-    "HERO_TAG": "Dr [Nom Prénom] — Psychologue Clinicienne",
+    "HERO_TAG": "Dr Marilen Oscinalde — Psychologue Clinicienne",
     "HERO_TITLE": "Sous les Oliviers : Un Espace d'Écoute, de Résilience et de Renaissance",
     "HERO_DESC": "Bienvenue dans un havre thérapeutique en pleine nature, conçu pour vous aider à retrouver le calme, traverser les moments de crise et redécouvrir la joie et la vitalité dans votre parcours quotidien.",
     "BTN_SPACES": "Explorer mes Espaces",
@@ -61,7 +61,7 @@
     "SUBTITLE": "Vous avez des questions ou souhaitez réserver un premier entretien informatif ? Remplissez le formulaire ci-dessous ou utilisez les canaux directs du cabinet dans l'oliveraie.",
     "SIDEBAR_HEADING": "Le Cabinet",
     "LOC_TITLE": "Siège Présentiel",
-    "LOC_DESC": "Immergé dans le calme de l'oliveraie — [Ville], Italie",
+    "LOC_DESC": "Immergé dans le calme de l'oliveraie — Perugia, Italie",
     "ONLINE_TITLE": "Consultation en Ligne",
     "ONLINE_DESC": "Disponible via des plateformes vidéo sécurisées où que vous soyez dans le monde.",
     "COMPLIANCE": "* Conformément à la loi italienne, toutes les prestations de santé suivent les directives du Code de Déontologie des Psychologues Italiens.",
