@@ -91,11 +91,20 @@
   }
   </script>
   
-    <script>
+  <script>
     (function() {
+      if (document.querySelector('link[rel="canonical"]')) return;
+
       var link = document.createElement('link');
       link.rel = 'canonical';
-      link.href = window.location.protocol + '//' + window.location.hostname + window.location.pathname;
+      
+      var canonicalUrl = window.location.protocol + '//' + window.location.hostname + window.location.pathname;
+      
+      if (canonicalUrl.length > window.location.protocol.length + window.location.hostname.length + 3 && canonicalUrl.endsWith('/')) {
+        canonicalUrl = canonicalUrl.slice(0, -1);
+      }
+      
+      link.href = canonicalUrl;
       document.head.appendChild(link);
     })();
   </script>
