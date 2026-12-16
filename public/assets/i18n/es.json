@@ -2,7 +2,7 @@
   "SEO": {
     "HOME": {
       "TITLE": "Inicio — L'Oliveto",
-      "DESC": "Dott.ssa Marilen Osinalde — Psicóloga Clínica. Un espacio terapéutico profesional para apoyarte en tu camino diario."
+      "DESC": "Dott.ssa Jane Doe — Psicóloga Clínica. Un espacio terapéutico profesional para apoyarte en tu camino diario."
     },    
     "SPACES": {
       "TITLE": "Procesos Terapéuticos — L'Oliveto",
@@ -27,7 +27,7 @@
     "ONLINE_LOC": "Disponible para consultas Online"
   },
   "HOME": {
-    "HERO_TAG": "Dott.ssa Marilen Osinalde — Psicóloga Clínica",
+    "HERO_TAG": "Dott.ssa Jane Doe — Psicóloga Clínica",
     "HERO_TITLE": "Espacio de Apoyo y Psicoterapia Clínica",
     "HERO_DESC": "Un entorno profesional diseñado para ayudarte a gestionar momentos de crisis, reducir el malestar emocional y recuperar la estabilidad en tu vida diaria.",
     "BTN_SPACES": "Explorar Servicios",
@@ -88,7 +88,7 @@
   "PRIVACY": {
     "TITLE": "Política de Privacidad",
     "TITOLARE_TITLE": "1. Responsable del Tratamiento",
-    "TITOLARE_DESC": "La Responsable del tratamiento es la Dott.ssa Marilen Osinalde, con consulta en Perugia, P.IVA: IT01234567890, inscrita en el Colegio de Psicólogos de la Región de Perugia, N° [Número]. Correo electrónico: info@loliveto.it.",
+    "TITOLARE_DESC": "La Responsable del tratamiento es la Dott.ssa Jane Doe, con consulta en Perugia, P.IVA: IT01234567890, inscrita en el Colegio de Psicólogos de la Región de Perugia, N° [Número]. Correo electrónico: info@loliveto.it.",
     "DATI_TITLE": "2. Sin Recopilación ni Tratamiento de Datos",
     "DATI_DESC": "Este sitio web tiene un carácter exclusivamente informativo. No cuenta con bases de datos, no almacena los mensajes enviados por correo electrónico, ni perfila o rastrea a los usuarios de ninguna manera. Los datos de navegación genéricos (ej. dirección IP) se gestionan de forma anónima y temporal por la infraestructura de alojamiento (Netlify) únicamente para garantizar la seguridad del sitio.",
     "FINALITA_TITLE": "3. Finalidad",

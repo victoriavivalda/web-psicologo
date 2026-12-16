@@ -2,7 +2,7 @@
   "SEO": {
     "HOME": {
       "TITLE": "Home — L'Oliveto",
-      "DESC": "Dott.ssa Marilen Osinalde — Clinical Psychologist. A professional therapeutic space to support you on your daily journey."
+      "DESC": "Dott.ssa Jane Doe — Clinical Psychologist. A professional therapeutic space to support you on your daily journey."
     },    
     "SPACES": {
       "TITLE": "Therapeutic Paths — L'Oliveto",
@@ -27,7 +27,7 @@
     "ONLINE_LOC": "Available for Online consultations"
   },
   "HOME": {
-    "HERO_TAG": "Dott.ssa Marilen Osinalde — Clinical Psychologist",
+    "HERO_TAG": "Dott.ssa Jane Doe — Clinical Psychologist",
     "HERO_TITLE": "Support Space and Clinical Psychotherapy",
     "HERO_DESC": "A professional environment designed to help you manage moments of crisis, reduce emotional distress, and regain stability in your daily life.",
     "BTN_SPACES": "Explore Services",
@@ -88,7 +88,7 @@
   "PRIVACY": {
     "TITLE": "Privacy Policy",
     "TITOLARE_TITLE": "1. Data Controller",
-    "TITOLARE_DESC": "The Data Controller is Dott.ssa Marilen Osinalde, located in Perugia, P.IVA: IT01234567890, registered with the Psychologist Order of the Perugia Region, No. [Number]. Email: info@loliveto.it.",
+    "TITOLARE_DESC": "The Data Controller is Dott.ssa Jane Doe, located in Perugia, P.IVA: IT01234567890, registered with the Psychologist Order of the Perugia Region, No. [Number]. Email: info@loliveto.it.",
     "DATI_TITLE": "2. No Data Collection or Processing",
     "DATI_DESC": "This website is exclusively informative. It does not contain any database modules, it does not store emails sent through the site, and it does not profile or track users in any way. Generic browsing data (e.g., IP address) is managed anonymously and temporarily by the hosting infrastructure (Netlify) solely to ensure site security.",
     "FINALITA_TITLE": "3. Purpose",

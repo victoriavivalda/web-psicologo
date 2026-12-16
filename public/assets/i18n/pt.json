@@ -2,7 +2,7 @@
   "SEO": {
     "HOME": {
       "TITLE": "Início — L'Oliveto",
-      "DESC": "Dott.ssa Marilen Osinalde — Psicóloga Clínica. Um espaço terapêutico profissional para apoiá-lo no seu percurso diário."
+      "DESC": "Dott.ssa Jane Doe — Psicóloga Clínica. Um espaço terapêutico profissional para apoiá-lo no seu percurso diário."
     },    
     "SPACES": {
       "TITLE": "Percursos Terapêuticos — L'Oliveto",
@@ -27,7 +27,7 @@
     "ONLINE_LOC": "Disponível para consultas Online"
   },
   "HOME": {
-    "HERO_TAG": "Dott.ssa Marilen Osinalde — Psicóloga Clínica",
+    "HERO_TAG": "Dott.ssa Jane Doe — Psicóloga Clínica",
     "HERO_TITLE": "Espaço de Apoio e Psicoterapia Clínica",
     "HERO_DESC": "Um ambiente profissional desenvolvido para ajudá-lo a gerir momentos de crise, reduzir o mal-estar emocional e recuperar a estabilidade no seu dia a dia.",
     "BTN_SPACES": "Explorar Serviços",
@@ -85,7 +85,7 @@
   "PRIVACY": {
     "TITLE": "Política de Privacidade",
     "TITOLARE_TITLE": "1. Responsável pelo Tratamento",
-    "TITOLARE_DESC": "A Responsável pelo tratamento é a Dott.ssa Marilen Osinalde, com consultório em Perúgia, P.IVA: IT01234567890, inscrita na Ordem dos Psicólogos da Região de Perúgia, N° [Número]. Email: info@loliveto.it.",
+    "TITOLARE_DESC": "A Responsável pelo tratamento é a Dott.ssa Jane Doe, com consultório em Perúgia, P.IVA: IT01234567890, inscrita na Ordem dos Psicólogos da Região de Perúgia, N° [Número]. Email: info@loliveto.it.",
     "DATI_TITLE": "2. Ausência de Recolha ou Tratamento de Dados",
     "DATI_DESC": "Este sítio web tem um caráter exclusivamente informativo. Não possui bases de dados, não armazena as mensagens enviadas por email, nem traça o perfil ou rastreia os utilizadores de forma alguma. Os dados genéricos de navegação (ex. endereço IP) são geridos de forma anónima e temporária pela infraestrutura de alojamento (Netlify) exclusivamente para garantir a segurança do sítio.",
     "FINALITA_TITLE": "3. Finalidade",

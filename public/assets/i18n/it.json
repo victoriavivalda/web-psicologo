@@ -2,7 +2,7 @@
   "SEO": {
     "HOME": {
       "TITLE": "Home | L'Oliveto",
-      "DESC": "Dott.ssa Marilen Osinalde — Psicologa Clinica"
+      "DESC": "Dott.ssa Jane Doe — Psicologa Clinica"
     },    
     "SPACES": {
       "TITLE": "Percorsi Terapeutici | L'Oliveto",
@@ -27,7 +27,7 @@
     "ONLINE_LOC": "Disponibile per consulenze Online"
   },
   "HOME": {
-    "HERO_TAG": "Dott.ssa Marilen Osinalde — Psicologa Clinica",
+    "HERO_TAG": "Dott.ssa Jane Doe — Psicologa Clinica",
     "HERO_TITLE": "Spazio di Supporto e Psicoterapia Clinica",
     "HERO_DESC": "Un ambiente professionale pensato per aiutarti a gestire i momenti di crisi, ridurre il malessere emotivo e ritrovare stabilità nel tuo percorso quotidiano.",
     "BTN_SPACES": "Esplora i Servizi",
@@ -88,7 +88,7 @@
   "PRIVACY": {
     "TITLE": "Privacy Policy",
     "TITOLARE_TITLE": "1. Titolare del Trattamento",
-    "TITOLARE_DESC": "Il Titolare del trattamento è la Dott.ssa Marilen Osinalde, con studio in Perugia, P.IVA: IT01234567890, iscritta all'Albo degli Psicologi della Regione Perugia, N° [Numero]. Email: info@loliveto.it.",
+    "TITOLARE_DESC": "Il Titolare del trattamento è la Dott.ssa Jane Doe, con studio in Perugia, P.IVA: IT01234567890, iscritta all'Albo degli Psicologi della Regione Perugia, N° [Numero]. Email: info@loliveto.it.",
     "DATI_TITLE": "2. Nessuna Raccolta o Trattamento di Dati",
     "DATI_DESC": "Questo sito web ha un carattere esclusivamente informativo. Non è presente alcun modulo di database, non vengono memorizzati i messaggi inviati tramite email, né vengono profilati o tracciati gli utenti in alcun modo. I dati di navigazione generici (es. indirizzo IP) vengono gestiti in forma anonima e temporanea dall'infrastruttura di hosting (Netlify) esclusivamente per garantire la sicurezza del sito.",
     "FINALITA_TITLE": "3. Finalità",

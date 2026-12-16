@@ -2,7 +2,7 @@
   "SEO": {
     "HOME": {
       "TITLE": "Accueil — L'Oliveto",
-      "DESC": "Dott.ssa Marilen Osinalde — Psychologue Clinicienne. Un espace thérapeutique professionnel pour vous accompagner dans votre quotidien."
+      "DESC": "Dott.ssa Jane Doe — Psychologue Clinicienne. Un espace thérapeutique professionnel pour vous accompagner dans votre quotidien."
     },    
     "SPACES": {
       "TITLE": "Parcours Thérapeutiques — L'Oliveto",
@@ -27,7 +27,7 @@
     "ONLINE_LOC": "Disponible pour des consultations en ligne"
   },
   "HOME": {
-    "HERO_TAG": "Dott.ssa Marilen Osinalde — Psychologue Clinicienne",
+    "HERO_TAG": "Dott.ssa Jane Doe — Psychologue Clinicienne",
     "HERO_TITLE": "Espace de Soutien et de Psychothérapie Clinique",
     "HERO_DESC": "Un environnement professionnel conçu pour vous aider à traverser les moments de crise, réduire la détresse émotionnelle et retrouver une stabilité au quotidien.",
     "BTN_SPACES": "Découvrir les Services",
@@ -85,7 +85,7 @@
   "PRIVACY": {
     "TITLE": "Politique de Confidentialité",
     "TITOLARE_TITLE": "1. Responsable du Traitement",
-    "TITOLARE_DESC": "La Responsable du traitement est la Dott.ssa Marilen Osinalde, dédiée à Pérouse, P.IVA : IT01234567890, inscrite à l'Ordre des Psychologues de la Région de Pérouse, N° [Numéro]. E-mail : info@loliveto.it.",
+    "TITOLARE_DESC": "La Responsable du traitement est la Dott.ssa Jane Doe, dédiée à Pérouse, P.IVA : IT01234567890, inscrite à l'Ordre des Psychologues de la Région de Pérouse, N° [Numéro]. E-mail : info@loliveto.it.",
     "DATI_TITLE": "2. Aucune Collecte ni Traitement de Données",
     "DATI_DESC": "Ce site web est exclusivement informatif. Il ne contient aucune base de données, ne stocke pas les messages envoyés par courriel, et ne profile ni ne suit les utilisateurs de quelque manière que ce soit. Les données de navigation génériques (ex. adresse IP) sont gérées de façon anonyme et temporaire par l'infrastructure d'hébergement (Netlify) uniquement pour garantir la sécurité du site.",
     "FINALITA_TITLE": "3. Finalité",

@@ -1,23 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://sitemaps.org">
   <url>
-    <loc>https://marilenoscinalde-psicologa.netlify.app</loc>
+    <loc>https://janedoe-psicologa.netlify.app</loc>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://marilenoscinalde-psicologa.netlify.app/spazi/</loc>
+    <loc>https://janedoe-psicologa.netlify.app/spazi/</loc>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://marilenoscinalde-psicologa.netlify.app/contatti/</loc>
+    <loc>https://janedoe-psicologa.netlify.app/contatti/</loc>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://marilenoscinalde-psicologa.netlify.app/privacy-policy/</loc>
+    <loc>https://janedoe-psicologa.netlify.app/privacy-policy/</loc>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://marilenoscinalde-psicologa.netlify.app/cookie-policy/</loc>
+    <loc>https://janedoe-psicologa.netlify.app/cookie-policy/</loc>
     <priority>0.3</priority>
   </url>
 </urlset>
